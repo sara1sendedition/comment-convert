@@ -3,12 +3,14 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width,initial-scale=1"/>
-  <title>Comment Converter: The high-intent comment inbox for creators</title>
-  <meta name="description" content="Comment Converter turns your overflowing Instagram, Facebook and YouTube comments into a prioritized inbox, then drafts replies in your own voice. You stay in control of what gets sent."/>
+  <title>CommentConvert: find the buyers in your comments</title>
+  <meta name="description" content="CommentConvert puts the people asking about your product or service at the top of your Instagram, Facebook and YouTube comments, with a suggested reply for each one. Join the waitlist."/>
   <link rel="icon" type="image/svg+xml" href="/logo.svg"/>
-  <meta property="og:title" content="Comment Converter: High-intent comment inbox for creators"/>
-  <meta property="og:description" content="Stop missing the comments that matter. Comment Converter prioritizes high-intent threads and drafts replies in your voice."/>
+  <meta property="og:title" content="CommentConvert: find the buyers in your comments"/>
+  <meta property="og:description" content="CommentConvert puts the people asking about your product or service at the top of your Instagram, Facebook and YouTube comments, with a suggested reply for each one. Join the waitlist."/>
   <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://commentconvert.com/"/>
+  <link rel="canonical" href="https://commentconvert.com/"/>
   <style>
     :root{
       --bg:#05050A;
@@ -132,6 +134,16 @@
     .foot{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
     .foot-links{display:flex;gap:22px}
     .foot-links a:hover{color:var(--ink)}
+      /* Waitlist */
+    .hero form.waitlist{margin-top:0}
+    .problem p{color:var(--muted);font-size:18px;max-width:720px;margin:0}
+    .link-card{display:block;margin-top:8px;padding:30px 32px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(91,127,255,0.06),rgba(164,91,255,0.04))}
+    .link-card:hover{border-color:rgba(255,255,255,0.25)}
+    .link-card h2{margin-bottom:10px}
+    .link-card .go{display:inline-block;margin-top:14px;font-weight:600;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .form-error{display:none;margin-top:14px;font-size:14px;color:#FFB4B4}
+    .form-error.show{display:block}
+    .proof{margin:22px auto 0;max-width:520px;font-size:15px;color:var(--ink);opacity:0.85}
   </style>
 </head>
 <body>
@@ -150,32 +162,31 @@
         <line x1="720" y1="455" x2="900" y2="455" stroke="url(#lg)" stroke-width="38" stroke-linecap="round"/>
         <polyline points="830,395 900,455 830,515" fill="none" stroke="url(#lg)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
-      <span class="brand-name">Comment Converter</span>
+      <span class="brand-name">CommentConvert</span>
     </a>
     <nav class="nav-links">
       <a href="#how">How it works</a>
-      <a href="#features">Features</a>
       <a href="#faq">FAQ</a>
-      <a href="https://cc.builddaily.app/inbox">Sign in</a>
     </nav>
-    <a class="cta" href="https://hub.builddaily.app/pricing">Get started</a>
+    <a class="cta" href="#waitlist">Join the waitlist</a>
   </div>
 </header>
 
 <main>
 
-<!-- HERO -->
 <section class="hero">
   <div class="wrap">
-    <h1>The comments that matter,<br/><span class="grad">finally rise to the top.</span></h1>
-    <p class="lede">Comment Converter pulls your Instagram, Facebook and YouTube comments into one inbox, surfaces the high-intent ones, and drafts replies in your voice. You review, edit, and decide what gets sent.</p>
-    <div class="cta-row">
-      <a class="btn primary" href="https://hub.builddaily.app/pricing">Get started →</a>
-      <a class="btn ghost" href="#how">See how it works</a>
-    </div>
-    <p class="micro">No auto-replies. You stay in control.</p>
+    <h1>Someone asked how to buy, and it's buried under <span class="grad">200 heart emojis.</span></h1>
+    <p class="lede">CommentConvert puts the buyers in your comments at the top, with a reply ready to send.</p>
+    <form class="waitlist" data-waitlist id="waitlist-hero">
+      <input type="email" name="EMAIL" placeholder="you@yourbrand.com" required aria-label="Email address"/>
+      <button class="btn primary" type="submit">Join the waitlist</button>
+    </form>
+    <p class="form-note">Waitlist members get access first.</p>
+    <p class="proof">Built by a YouTube coach who's read thousands of creators' comment sections.</p>
+    <p class="thanks">You're on the list. We'll email you the day CommentConvert opens.</p>
+    <p class="form-error">That didn't go through. Please try again, or email contact@commentconvert.com.</p>
 
-    <!-- Mock UI -->
     <div class="mock" aria-hidden="true">
       <div class="mock-bar"><span></span><span></span><span></span></div>
       <div class="mock-grid">
@@ -210,89 +221,54 @@
   </div>
 </section>
 
-<!-- FEATURES -->
-<section id="features">
+<section class="problem">
   <div class="wrap">
-    <h2>What does Comment Converter do for creators?</h2>
-    <p class="sub">Comment Converter is a comment inbox for creators who get more comments than they can keep up with. It pulls your Instagram, Facebook and YouTube comments into one place, puts real questions, warm leads and repeat fans at the top, and drafts replies in your voice that you review before anything gets sent. Most creators only read about 10% of their comments, so this is how the valuable ones stop getting buried. As of October 2026, Comment Converter is $9 a month on its own, or it's included in the BuildDaily all-tools bundle for $29 a month.</p>
-
-    <div class="grid">
-      <div class="card">
-        <div class="ico">★</div>
-        <h3>One inbox, every comment</h3>
-        <p>Pull comments from your channels into a single, searchable inbox. No more bouncing between tabs and apps.</p>
-      </div>
-      <div class="card">
-        <div class="ico">↑</div>
-        <h3>High‑intent first</h3>
-        <p>Threads with real questions, strong engagement, or buying signals surface to the top. The fluff falls away.</p>
-      </div>
-      <div class="card">
-        <div class="ico">✎</div>
-        <h3>Drafts in your voice</h3>
-        <p>Trained on examples you approve, not generic templates. Each suggestion sounds like you actually wrote it.</p>
-      </div>
-      <div class="card">
-        <div class="ico">⌘</div>
-        <h3>Keyboard‑fast review</h3>
-        <p>Approve, edit, or skip with a single key. Get through 200 comments in the time it used to take to read 20.</p>
-      </div>
-      <div class="card">
-        <div class="ico">⊕</div>
-        <h3>Tag and triage</h3>
-        <p>Mark warm leads, questions, sponsorship inquiries, and repeat viewers. Filter when you need to follow up.</p>
-      </div>
-      <div class="card">
-        <div class="ico">⌖</div>
-        <h3>You stay in control</h3>
-        <p>Nothing posts on your behalf unless you explicitly choose to send. No silent auto‑replies. Ever.</p>
-      </div>
-    </div>
+    <h2>Your buyers are already in your comments</h2>
+    <p>When a video takes off, comments pile up faster than you can read them. Somewhere between the emojis and the "love this" replies is someone asking what your coaching costs, whether the course includes templates, or where to book a call. If you find that comment a week later, they've often already bought from someone who answered.</p>
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
 <section id="how">
   <div class="wrap">
-    <h2>From overwhelmed to caught up,<br/>in three steps.</h2>
-
+    <h2>How it works</h2>
     <div class="steps">
       <div class="step">
         <h3>Connect your channels</h3>
-        <p>Sign in with the platforms you create on. We use official login (no scraping, no password sharing).</p>
+        <p>You sign in with Instagram, Facebook or YouTube's official login, so you never share a password.</p>
       </div>
       <div class="step">
-        <h3>Let the inbox sort itself</h3>
-        <p>Comment Converter scores and groups your incoming comments so the highest-value threads sit at the top of your inbox.</p>
+        <h3>Buyers rise to the top</h3>
+        <p>Questions about price, availability and how to buy are sorted above the praise and the small talk.</p>
       </div>
       <div class="step">
-        <h3>Review drafts, hit send</h3>
-        <p>Skim AI‑drafted replies in your voice. Edit anything you want, then send, or copy out and reply manually.</p>
-      </div>
-    </div>
-
-    <div class="trust">
-      <div class="ico">✓</div>
-      <div>
-        <h3>Built around human review, not silent automation</h3>
-        <p>Comment Converter never posts replies on your behalf without your explicit action. Your audience gets you, just faster, and to more of them.</p>
+        <h3>Start from a suggested reply</h3>
+        <p>Each high-intent comment comes with a reply written in your voice. Edit it, then send it. Nothing posts unless you hit send.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- FAQ -->
+<section>
+  <div class="wrap">
+    <a class="link-card" href="/negative-comments">
+      <h2>Stopped reading your comments because of one cruel one?</h2>
+      <p class="sub">You can reply to the good ones without ever seeing the mean ones.</p>
+      <span class="go">See how CommentConvert filters out bullying and spam →</span>
+    </a>
+  </div>
+</section>
+
 <section id="faq">
   <div class="wrap" style="max-width:780px">
     <h2>Everything you'd want to ask before connecting an account.</h2>
 
     <div style="margin-top:36px">
       <details>
-        <summary>Will Comment Converter post replies for me automatically?</summary>
-        <p>No. Comment Converter generates draft replies for you to review. Nothing is published unless you explicitly take action, and even then, only on platforms whose APIs support that, with your prior consent.</p>
+        <summary>Will CommentConvert post replies for me automatically?</summary>
+        <p>No. CommentConvert generates draft replies for you to review. Nothing is published unless you explicitly take action, and even then, only on platforms whose APIs support that, with your prior consent.</p>
       </details>
       <details>
-        <summary>What data does Comment Converter access?</summary>
+        <summary>What data does CommentConvert access?</summary>
         <p>The minimum needed to do its job: your basic account info from your platform login, and the comments on content you own or have authorized us to read. We do not access your DMs, video drafts, or analytics that are not required for the inbox to function. Full details are in our <a href="/privacy">Privacy Policy</a>.</p>
       </details>
       <details>
@@ -301,28 +277,26 @@
       </details>
       <details>
         <summary>Can I disconnect my account at any time?</summary>
-        <p>Yes. You can revoke access from inside Comment Converter or from your platform's connected-apps settings. When you do, we delete the access tokens immediately and your stored comment data on the schedule outlined in our Privacy Policy.</p>
+        <p>Yes. You can revoke access from inside CommentConvert or from your platform's connected-apps settings. When you do, we delete the access tokens immediately and your stored comment data on the schedule outlined in our Privacy Policy.</p>
       </details>
       <details>
         <summary>Which platforms are supported?</summary>
-        <p>Comment Converter works with Instagram, Facebook and YouTube. TikTok does not let apps pull comments, so we cannot offer TikTok comment replies.</p>
-      </details>
-      <details>
-        <summary>How much does it cost?</summary>
-        <p>As of October 2026, Comment Converter is $9 a month with 30 runs each month, and it's also part of the BuildDaily all-tools bundle for $29 a month. You can cancel anytime.</p>
+        <p>CommentConvert works with Instagram, Facebook and YouTube. TikTok does not let apps pull comments, so we cannot offer TikTok comment replies.</p>
       </details>
     </div>
   </div>
 </section>
 
-<!-- CTA section -->
 <section class="final" id="waitlist">
   <div class="wrap">
-    <h2>Start building your <span class="grad">high-intent inbox</span>.</h2>
-    <p class="sub" style="margin:0 auto">Choose the plan that works for you, and you'll be replying to your most valuable comments in minutes.</p>
-
-    <a class="btn primary" href="https://hub.builddaily.app/pricing" style="margin-top:32px">Get started →</a>
-    <p class="form-note">As of October 2026, Comment Converter is $9 a month, or $29 a month as part of the full BuildDaily bundle.</p>
+    <h2>Be ready for the next person who asks how to buy.</h2>
+    <p class="sub" style="margin:0 auto">Join the waitlist and we'll email you the day CommentConvert opens.</p>
+    <form class="waitlist" data-waitlist id="waitlist-final">
+      <input type="email" name="EMAIL" placeholder="you@yourbrand.com" required aria-label="Email address"/>
+      <button class="btn primary" type="submit">Join the waitlist</button>
+    </form>
+    <p class="thanks">You're on the list. We'll email you the day CommentConvert opens.</p>
+    <p class="form-error">That didn't go through. Please try again, or email contact@commentconvert.com.</p>
   </div>
 </section>
 
@@ -330,22 +304,42 @@
 
 <footer>
   <div class="wrap foot">
-    <div>© <span id="yr">2026</span> Comment Converter · A BuildDaily product</div>
+    <div>© <span id="yr">2026</span> CommentConvert</div>
     <div class="foot-links">
+      <a href="/negative-comments">Negative comments</a>
       <a href="/privacy">Privacy</a>
       <a href="/terms">Terms</a>
-      <a href="mailto:support@builddaily.app">Contact</a>
+      <a href="mailto:contact@commentconvert.com">Contact</a>
     </div>
   </div>
 </footer>
 
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();
-  // If the form was submitted and the page reloaded with Netlify's success param,
-  // show the thanks message. Netlify also has a built-in success page; this is a fallback.
-  if (location.search.indexOf('success=true') !== -1) {
-    document.getElementById('thanks').classList.add('show');
-  }
+
+  // Waitlist sign-ups go to the Brevo list "CommentConvert Waitlist"
+  // through a Brevo embedded form. Paste that form's action URL below.
+  var BREVO_FORM_URL = 'https://ae522b58.sibforms.com/serve/MUIFAEqo1dOdN7u_3YewlfrGlqG9GEI3GVsPmtLbDqY7ey7t2_NU9ZPsBqGtvrbHIk6bR_Mk3UrTQBKtW80ei5cUlrxCOoYlyxxA20TFgTXsu8STcWKexMZtIMIbEtjUvWONpnljum-oFnHvtT_AMGDuKWMBHcubFJ7X2utiXvYMtBZaUVQFruP5sCTPTgxzBt38leCkZhXFuUTn';
+
+  document.querySelectorAll('form[data-waitlist]').forEach(function (form) {
+    var thanks = form.parentNode.querySelector('.thanks');
+    var error = form.parentNode.querySelector('.form-error');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      error.classList.remove('show');
+      var data = new FormData(form);
+      data.append('email_address_check', '');
+      data.append('locale', 'en');
+      fetch(BREVO_FORM_URL, { method: 'POST', body: data, mode: 'no-cors' })
+        .then(function () {
+          form.style.display = 'none';
+          var note = form.parentNode.querySelector('.form-note');
+          if (note) note.style.display = 'none';
+          thanks.classList.add('show');
+        })
+        .catch(function () { error.classList.add('show'); });
+    });
+  });
 </script>
 </body>
 </html>

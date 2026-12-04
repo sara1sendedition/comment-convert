@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>CommentConvert: stop dreading your comment section</title>
+  <meta name="description" content="One cruel comment shouldn't decide whether you post tomorrow. CommentConvert filters bullying and spam out of your inbox and keeps the feedback that helps. Join the waitlist."/>
+  <link rel="icon" type="image/svg+xml" href="/logo.svg"/>
+  <meta property="og:title" content="CommentConvert: stop dreading your comment section"/>
+  <meta property="og:description" content="One cruel comment shouldn't decide whether you post tomorrow. CommentConvert filters bullying and spam out of your inbox and keeps the feedback that helps. Join the waitlist."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://commentconvert.com/negative-comments"/>
+  <link rel="canonical" href="https://commentconvert.com/negative-comments"/>
+  <style>
+    :root{
+      --bg:#05050A;
+      --bg-2:#0B0B14;
+      --ink:#F5F6FF;
+      --muted:#9AA0BE;
+      --line:rgba(255,255,255,0.08);
+      --blue:#5BC0FF;
+      --indigo:#5B7FFF;
+      --purple:#A45BFF;
+      --grad: linear-gradient(135deg,#5BC0FF 0%,#5B7FFF 50%,#A45BFF 100%);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+    a{color:inherit;text-decoration:none}
+    img,svg{display:block;max-width:100%}
+    .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+    /* Background glow */
+    body{
+      background:
+        radial-gradient(900px 500px at 80% -10%, rgba(91,127,255,0.25), transparent 60%),
+        radial-gradient(700px 400px at 10% 10%, rgba(164,91,255,0.18), transparent 60%),
+        var(--bg);
+    }
+
+    /* Nav */
+    header.nav{position:sticky;top:0;z-index:10;backdrop-filter:saturate(180%) blur(14px);background:rgba(5,5,10,0.6);border-bottom:1px solid var(--line)}
+    .nav-row{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-0.01em}
+    .brand svg{width:32px;height:32px}
+    .brand-name{font-size:17px}
+    .nav a.cta{padding:10px 16px;border-radius:999px;background:var(--grad);color:#0A0A14;font-weight:700;font-size:14px}
+    .nav-links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+    .nav-links a:hover{color:var(--ink)}
+    @media(max-width:680px){.nav-links{display:none}}
+
+    /* Hero */
+    .hero{padding:96px 0 56px;text-align:center}
+    h1{font-size:clamp(38px,6vw,68px);line-height:1.05;letter-spacing:-0.025em;margin:0 0 22px;font-weight:800}
+    h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lede{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:680px;margin:0 auto 36px}
+    .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
+    .btn{padding:14px 22px;border-radius:12px;font-weight:600;font-size:15px;display:inline-flex;align-items:center;gap:8px;cursor:pointer;border:0;font-family:inherit}
+    .btn.primary{background:var(--grad);color:#0A0A14}
+    .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+    .btn.ghost:hover{border-color:rgba(255,255,255,0.25)}
+    .micro{color:var(--muted);font-size:13px}
+
+    /* Hero mock */
+    .mock{margin:60px auto 0;max-width:920px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.01));box-shadow:0 30px 80px -20px rgba(0,0,0,0.6),0 0 0 1px rgba(255,255,255,0.02)}
+    .mock-bar{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line)}
+    .mock-bar span{width:11px;height:11px;border-radius:50%;background:#272838}
+    .mock-grid{display:grid;grid-template-columns:280px 1fr;min-height:380px}
+    @media(max-width:680px){.mock-grid{grid-template-columns:1fr}.mock-side{display:none}}
+    .mock-side{border-right:1px solid var(--line);padding:14px}
+    .mock-side h4{margin:0 0 12px;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted)}
+    .row{display:flex;align-items:center;gap:10px;padding:10px 8px;border-radius:8px;font-size:13px;color:var(--muted)}
+    .row.active{background:rgba(91,127,255,0.12);color:var(--ink)}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--grad);flex:none}
+    .mock-main{padding:22px}
+    .thread{border-bottom:1px solid var(--line);padding:14px 0}
+    .thread:last-child{border:0}
+    .thread .who{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+    .ava{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,#5B7FFF,#A45BFF);font-size:12px;display:grid;place-items:center;color:#fff;font-weight:700}
+    .name{font-weight:600;font-size:14px}
+    .tag{font-size:10px;padding:3px 8px;border-radius:999px;background:rgba(91,127,255,0.18);color:#B8C5FF;letter-spacing:0.04em;text-transform:uppercase}
+    .tag.warm{background:rgba(164,91,255,0.18);color:#D5BFFF}
+    .body{color:var(--muted);font-size:14px;margin-left:36px}
+    .draft{margin:10px 0 0 36px;padding:12px 14px;border:1px dashed rgba(255,255,255,0.15);border-radius:10px;font-size:13px;color:var(--ink);background:rgba(91,127,255,0.06)}
+    .draft .label{font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+
+    /* Sections */
+    section{padding:88px 0;border-top:1px solid var(--line)}
+    h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;letter-spacing:-0.02em;margin:0 0 16px;font-weight:800}
+    .sub{color:var(--muted);font-size:17px;max-width:640px}
+
+    .grid{display:grid;gap:18px;grid-template-columns:repeat(3,1fr);margin-top:48px}
+    @media(max-width:880px){.grid{grid-template-columns:1fr}}
+    .card{padding:26px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,rgba(255,255,255,0.025),rgba(255,255,255,0.005))}
+    .card .ico{width:38px;height:38px;border-radius:10px;background:var(--grad);display:grid;place-items:center;margin-bottom:18px;color:#0A0A14;font-weight:800}
+    .card h3{margin:0 0 8px;font-size:18px}
+    .card p{margin:0;color:var(--muted);font-size:15px}
+
+    /* Steps */
+    .steps{display:grid;gap:18px;grid-template-columns:repeat(3,1fr);margin-top:48px;counter-reset:step}
+    @media(max-width:880px){.steps{grid-template-columns:1fr}}
+    .step{padding:28px;border:1px solid var(--line);border-radius:16px;position:relative}
+    .step::before{counter-increment:step;content:counter(step);position:absolute;top:-18px;left:24px;width:34px;height:34px;border-radius:10px;background:var(--grad);color:#0A0A14;font-weight:800;display:grid;place-items:center;font-size:15px}
+    .step h3{margin:8px 0 8px;font-size:18px}
+    .step p{margin:0;color:var(--muted);font-size:15px}
+
+    /* Trust callout */
+    .trust{margin-top:52px;border:1px solid var(--line);border-radius:18px;padding:30px 32px;display:flex;gap:18px;align-items:flex-start;background:linear-gradient(180deg,rgba(91,127,255,0.06),rgba(164,91,255,0.04))}
+    .trust .ico{flex:none;width:42px;height:42px;border-radius:12px;background:var(--grad);display:grid;place-items:center;font-weight:800;color:#0A0A14}
+    .trust h3{margin:0 0 8px;font-size:18px}
+    .trust p{margin:0;color:var(--muted);font-size:15px}
+
+    /* FAQ */
+    details{border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px;background:rgba(255,255,255,0.02)}
+    details[open]{background:rgba(91,127,255,0.05)}
+    summary{cursor:pointer;font-weight:600;list-style:none}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"+";float:right;color:var(--muted);transition:transform 0.2s}
+    details[open] summary::after{content:"−"}
+    details p{color:var(--muted);margin:14px 0 0;font-size:15px}
+
+    /* CTA section */
+    .final{text-align:center;padding:120px 0}
+    .final h2{margin-bottom:14px}
+    form.waitlist{margin:32px auto 0;max-width:480px;display:flex;gap:8px;flex-wrap:wrap}
+    form.waitlist input[type=email]{flex:1;min-width:220px;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,0.04);color:var(--ink);font-size:15px;font-family:inherit}
+    form.waitlist input[type=email]:focus{outline:none;border-color:rgba(91,127,255,0.6)}
+    form.waitlist button{flex:none}
+    .form-note{margin-top:14px;font-size:13px;color:var(--muted)}
+    .thanks{display:none;margin-top:18px;padding:14px 18px;border-radius:12px;background:rgba(91,127,255,0.12);color:var(--ink);font-size:15px}
+    .thanks.show{display:block}
+
+    /* Footer */
+    footer{border-top:1px solid var(--line);padding:48px 0 60px;color:var(--muted);font-size:14px}
+    .foot{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+    .foot-links{display:flex;gap:22px}
+    .foot-links a:hover{color:var(--ink)}
+      /* Waitlist */
+    .hero form.waitlist{margin-top:0}
+    .problem p{color:var(--muted);font-size:18px;max-width:720px;margin:0}
+    .link-card{display:block;margin-top:8px;padding:30px 32px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(91,127,255,0.06),rgba(164,91,255,0.04))}
+    .link-card:hover{border-color:rgba(255,255,255,0.25)}
+    .link-card h2{margin-bottom:10px}
+    .link-card .go{display:inline-block;margin-top:14px;font-weight:600;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .form-error{display:none;margin-top:14px;font-size:14px;color:#FFB4B4}
+    .form-error.show{display:block}
+    .proof{margin:22px auto 0;max-width:520px;font-size:15px;color:var(--ink);opacity:0.85}
+  </style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="brand" href="/">
+      <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#5BC0FF"/><stop offset="55%" stop-color="#5B7FFF"/><stop offset="100%" stop-color="#A45BFF"/>
+        </linearGradient></defs>
+        <path d="M250 270 L640 270 Q720 270 720 350 L720 560 Q720 640 640 640 L360 640 L280 740 L290 640 Q230 638 230 580 L230 350 Q230 270 310 270 Z" fill="none" stroke="url(#lg)" stroke-width="38" stroke-linejoin="round"/>
+        <line x1="305" y1="400" x2="640" y2="400" stroke="url(#lg)" stroke-width="34" stroke-linecap="round"/>
+        <line x1="305" y1="475" x2="600" y2="475" stroke="url(#lg)" stroke-width="34" stroke-linecap="round"/>
+        <line x1="305" y1="550" x2="540" y2="550" stroke="url(#lg)" stroke-width="34" stroke-linecap="round"/>
+        <line x1="720" y1="455" x2="900" y2="455" stroke="url(#lg)" stroke-width="38" stroke-linecap="round"/>
+        <polyline points="830,395 900,455 830,515" fill="none" stroke="url(#lg)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-name">CommentConvert</span>
+    </a>
+    <a class="cta" href="#waitlist">Join the waitlist</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>One cruel comment shouldn't decide whether you <span class="grad">post tomorrow.</span></h1>
+    <p class="lede">CommentConvert hides the bullying and spam, so you can get back to replying to the people who want to hear from you.</p>
+    <form class="waitlist" data-waitlist id="waitlist-hero">
+      <input type="email" name="EMAIL" placeholder="you@yourbrand.com" required aria-label="Email address"/>
+      <button class="btn primary" type="submit">Join the waitlist</button>
+    </form>
+    <p class="form-note">Waitlist members get access first.</p>
+    <p class="proof">Built by a YouTube coach who's read thousands of creators' comment sections.</p>
+    <p class="thanks">You're on the list. We'll email you the day CommentConvert opens.</p>
+    <p class="form-error">That didn't go through. Please try again, or email contact@commentconvert.com.</p>
+  </div>
+</section>
+
+<section class="problem">
+  <div class="wrap">
+    <h2>Thick skin isn't the fix</h2>
+    <p>Most creators deal with it the same way. One comment gets under your skin, you tell yourself to toughen up, and then you quietly stop opening the comment section. That keeps the mean ones away, but it also hides the person asking about your offer and the viewer telling you which part of the video they wanted more of.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What you see instead</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Bullying and spam stay out of sight</h3>
+        <p>They're filtered into a separate folder you never have to open.</p>
+      </div>
+      <div class="card">
+        <h3>Useful feedback stays, even when it's blunt</h3>
+        <p>A comment saying your audio was quiet is kept, because it helps you make the next video better.</p>
+      </div>
+      <div class="card">
+        <h3>Buyers come first, with a reply ready</h3>
+        <p>High-intent comments sit at the top with a suggested reply, so answering takes seconds.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="waitlist">
+  <div class="wrap">
+    <h2>Start replying to your comments again.</h2>
+    <p class="sub" style="margin:0 auto">Join the waitlist and we'll email you the day CommentConvert opens.</p>
+    <form class="waitlist" data-waitlist id="waitlist-final">
+      <input type="email" name="EMAIL" placeholder="you@yourbrand.com" required aria-label="Email address"/>
+      <button class="btn primary" type="submit">Join the waitlist</button>
+    </form>
+    <p class="thanks">You're on the list. We'll email you the day CommentConvert opens.</p>
+    <p class="form-error">That didn't go through. Please try again, or email contact@commentconvert.com.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© <span id="yr">2026</span> CommentConvert</div>
+    <div class="foot-links">
+      <a href="/negative-comments">Negative comments</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="mailto:contact@commentconvert.com">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Waitlist sign-ups go to the Brevo list "CommentConvert Waitlist"
+  // through a Brevo embedded form. Paste that form's action URL below.
+  var BREVO_FORM_URL = 'https://ae522b58.sibforms.com/serve/MUIFAEqo1dOdN7u_3YewlfrGlqG9GEI3GVsPmtLbDqY7ey7t2_NU9ZPsBqGtvrbHIk6bR_Mk3UrTQBKtW80ei5cUlrxCOoYlyxxA20TFgTXsu8STcWKexMZtIMIbEtjUvWONpnljum-oFnHvtT_AMGDuKWMBHcubFJ7X2utiXvYMtBZaUVQFruP5sCTPTgxzBt38leCkZhXFuUTn';
+
+  document.querySelectorAll('form[data-waitlist]').forEach(function (form) {
+    var thanks = form.parentNode.querySelector('.thanks');
+    var error = form.parentNode.querySelector('.form-error');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      error.classList.remove('show');
+      var data = new FormData(form);
+      data.append('email_address_check', '');
+      data.append('locale', 'en');
+      fetch(BREVO_FORM_URL, { method: 'POST', body: data, mode: 'no-cors' })
+        .then(function () {
+          form.style.display = 'none';
+          var note = form.parentNode.querySelector('.form-note');
+          if (note) note.style.display = 'none';
+          thanks.classList.add('show');
+        })
+        .catch(function () { error.classList.add('show'); });
+    });
+  });
+</script>
+</body>
+</html>
