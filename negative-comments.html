@@ -11,160 +11,162 @@
   <meta property="og:type" content="website"/>
   <meta property="og:url" content="https://commentconvert.com/negative-comments"/>
   <link rel="canonical" href="https://commentconvert.com/negative-comments"/>
+  <link rel="preload" href="/fonts/archivo-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin/>
   <style>
+    @font-face{font-family:"Archivo";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/archivo-latin-700-normal.woff2) format("woff2")}
+    @font-face{font-family:"Archivo";font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/archivo-latin-800-normal.woff2) format("woff2")}
+    @font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-latin-400-normal.woff2) format("woff2")}
+    @font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/inter-latin-500-normal.woff2) format("woff2")}
+    @font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/inter-latin-600-normal.woff2) format("woff2")}
+    @font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/inter-latin-700-normal.woff2) format("woff2")}
     :root{
-      --bg:#05050A;
-      --bg-2:#0B0B14;
-      --ink:#F5F6FF;
-      --muted:#9AA0BE;
-      --line:rgba(255,255,255,0.08);
-      --blue:#5BC0FF;
-      --indigo:#5B7FFF;
-      --purple:#A45BFF;
-      --grad: linear-gradient(135deg,#5BC0FF 0%,#5B7FFF 50%,#A45BFF 100%);
+      --cream:#FBF4E8;
+      --sand:#F1E4CE;
+      --sand-deep:#E6D3B3;
+      --paper:#FFFFFF;
+      --ink:#1E1A16;
+      --muted:#6E655A;
+      --line:rgba(30,26,22,0.10);
+      --purple:#6B3FD9;
+      --purple-dark:#5530B8;
+      --purple-soft:#EEE7FD;
     }
     *{box-sizing:border-box}
-    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+    html,body{margin:0;padding:0}
+    body{background:var(--paper);color:var(--ink);font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.6;font-size:17px}
     a{color:inherit;text-decoration:none}
     img,svg{display:block;max-width:100%}
-    .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-
-    /* Background glow */
-    body{
-      background:
-        radial-gradient(900px 500px at 80% -10%, rgba(91,127,255,0.25), transparent 60%),
-        radial-gradient(700px 400px at 10% 10%, rgba(164,91,255,0.18), transparent 60%),
-        var(--bg);
-    }
+    .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+    h1,h2,h3{font-family:"Archivo","Inter",sans-serif;letter-spacing:-0.02em;margin:0}
+    h1,h2{text-wrap:balance}
+    p{text-wrap:pretty}
 
     /* Nav */
-    header.nav{position:sticky;top:0;z-index:10;backdrop-filter:saturate(180%) blur(14px);background:rgba(5,5,10,0.6);border-bottom:1px solid var(--line)}
-    .nav-row{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
-    .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-0.01em}
-    .brand svg{width:32px;height:32px}
-    .brand-name{font-size:17px}
-    .nav a.cta{padding:10px 16px;border-radius:999px;background:var(--grad);color:#0A0A14;font-weight:700;font-size:14px}
-    .nav-links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+    header.nav{position:sticky;top:0;z-index:20;background:rgba(251,244,232,0.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav-row{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px}
+    .brand svg{width:30px;height:30px;color:var(--purple)}
+    .nav-links{display:flex;gap:28px;font-size:13px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted)}
     .nav-links a:hover{color:var(--ink)}
-    @media(max-width:680px){.nav-links{display:none}}
+    .nav-cta{padding:10px 18px;border:1.5px solid var(--ink);border-radius:999px;font-size:14px;font-weight:600}
+    .nav-cta:hover{background:var(--ink);color:var(--cream)}
+    @media(max-width:720px){.nav-links{display:none}}
 
     /* Hero */
-    .hero{padding:96px 0 56px;text-align:center}
-    h1{font-size:clamp(38px,6vw,68px);line-height:1.05;letter-spacing:-0.025em;margin:0 0 22px;font-weight:800}
-    h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .lede{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:680px;margin:0 auto 36px}
-    .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
-    .btn{padding:14px 22px;border-radius:12px;font-weight:600;font-size:15px;display:inline-flex;align-items:center;gap:8px;cursor:pointer;border:0;font-family:inherit}
-    .btn.primary{background:var(--grad);color:#0A0A14}
-    .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-    .btn.ghost:hover{border-color:rgba(255,255,255,0.25)}
-    .micro{color:var(--muted);font-size:13px}
+    .hero{background:linear-gradient(180deg,var(--cream) 0%,var(--sand) 100%);padding:88px 0 0;text-align:center}
+    h1{font-size:clamp(40px,6.4vw,84px);line-height:1.02;font-weight:800;max-width:1060px;margin:0 auto}
+    .bubble{display:inline-flex;align-items:center;gap:12px;vertical-align:middle;height:0.92em;padding:0 22px 0 8px;margin:0 6px;border-radius:999px;background:var(--paper);box-shadow:0 10px 30px -12px rgba(60,40,20,0.35);font-family:"Inter",sans-serif;letter-spacing:0;transform:translateY(-0.06em)}
+    .bubble .ava{width:0.66em;height:0.66em;border-radius:50%;background:var(--purple);color:#fff;display:grid;place-items:center;font-size:0.26em;font-weight:700;flex:none}
+    .bubble .say{display:flex;flex-direction:column;text-align:left;line-height:1.2}
+    .bubble .who{font-size:0.15em;font-weight:600;color:var(--muted)}
+    .bubble .what{font-size:0.2em;font-weight:600;color:var(--ink);white-space:nowrap}
+    .bubble.hidden-comment .ava{background:var(--sand-deep);color:var(--muted)}
+    .bubble.hidden-comment .what{color:var(--muted)}
+    .bubble .tag{font-size:0.14em;font-weight:700;color:var(--purple);background:var(--purple-soft);padding:0.3em 0.7em;border-radius:999px;white-space:nowrap}
+    @media(max-width:640px){.bubble{padding:0 14px 0 6px;gap:8px}.bubble .ava{width:26px;height:26px;font-size:11px}.bubble .who{display:none}.bubble .what{font-size:0.26em}.bubble .tag{display:none}}
+    .lede{font-size:clamp(18px,1.7vw,21px);color:var(--muted);max-width:600px;margin:26px auto 34px}
 
-    /* Hero mock */
-    .mock{margin:60px auto 0;max-width:920px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.01));box-shadow:0 30px 80px -20px rgba(0,0,0,0.6),0 0 0 1px rgba(255,255,255,0.02)}
-    .mock-bar{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line)}
-    .mock-bar span{width:11px;height:11px;border-radius:50%;background:#272838}
-    .mock-grid{display:grid;grid-template-columns:280px 1fr;min-height:380px}
-    @media(max-width:680px){.mock-grid{grid-template-columns:1fr}.mock-side{display:none}}
-    .mock-side{border-right:1px solid var(--line);padding:14px}
-    .mock-side h4{margin:0 0 12px;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted)}
-    .row{display:flex;align-items:center;gap:10px;padding:10px 8px;border-radius:8px;font-size:13px;color:var(--muted)}
-    .row.active{background:rgba(91,127,255,0.12);color:var(--ink)}
-    .dot{width:8px;height:8px;border-radius:50%;background:var(--grad);flex:none}
-    .mock-main{padding:22px}
-    .thread{border-bottom:1px solid var(--line);padding:14px 0}
-    .thread:last-child{border:0}
-    .thread .who{display:flex;align-items:center;gap:10px;margin-bottom:6px}
-    .ava{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,#5B7FFF,#A45BFF);font-size:12px;display:grid;place-items:center;color:#fff;font-weight:700}
-    .name{font-weight:600;font-size:14px}
-    .tag{font-size:10px;padding:3px 8px;border-radius:999px;background:rgba(91,127,255,0.18);color:#B8C5FF;letter-spacing:0.04em;text-transform:uppercase}
-    .tag.warm{background:rgba(164,91,255,0.18);color:#D5BFFF}
-    .body{color:var(--muted);font-size:14px;margin-left:36px}
-    .draft{margin:10px 0 0 36px;padding:12px 14px;border:1px dashed rgba(255,255,255,0.15);border-radius:10px;font-size:13px;color:var(--ink);background:rgba(91,127,255,0.06)}
-    .draft .label{font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+    /* Form */
+    form.waitlist{display:flex;gap:8px;max-width:480px;margin:0 auto;padding:6px;background:var(--paper);border:1px solid var(--line);border-radius:999px;box-shadow:0 12px 30px -18px rgba(60,40,20,0.4)}
+    form.waitlist input{flex:1;min-width:0;border:0;background:transparent;padding:12px 18px;font:inherit;font-size:16px;color:var(--ink);outline:none}
+    form.waitlist button{flex:none;border:0;border-radius:999px;background:var(--purple);color:#fff;font:inherit;font-size:15px;font-weight:600;padding:12px 22px;cursor:pointer}
+    form.waitlist button:hover{background:var(--purple-dark)}
+    @media(max-width:480px){form.waitlist{flex-direction:column;border-radius:22px}form.waitlist button{padding:14px}}
+    .form-note{margin:14px 0 0;font-size:14px;color:var(--muted)}
+    .thanks{display:none;max-width:480px;margin:0 auto;padding:16px 22px;border-radius:999px;background:var(--purple-soft);color:var(--purple-dark);font-weight:600;font-size:15px}
+    .thanks.show{display:block}
+    .form-error{display:none;margin:14px 0 0;font-size:14px;color:#B3261E}
+    .form-error.show{display:block}
+
+    /* Strip under the hero */
+    .strip{margin-top:72px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:22px 0;font-size:14px;color:var(--muted);text-align:left}
+    .strip .proof{font-weight:600;color:var(--ink);max-width:520px}
+    .platforms{display:flex;gap:22px;align-items:center;font-weight:700;letter-spacing:0.04em;text-transform:uppercase;font-size:12px}
+    .platforms span{display:flex;align-items:center;gap:8px}
+    .platforms i{width:8px;height:8px;border-radius:50%;background:var(--purple);display:block}
 
     /* Sections */
-    section{padding:88px 0;border-top:1px solid var(--line)}
-    h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;letter-spacing:-0.02em;margin:0 0 16px;font-weight:800}
-    .sub{color:var(--muted);font-size:17px;max-width:640px}
+    section{padding:104px 0}
+    h2{font-size:clamp(32px,4vw,52px);line-height:1.08;font-weight:800}
+    .center{text-align:center}
+    .sub{color:var(--muted);font-size:18px;max-width:620px}
+    .center .sub{margin-left:auto;margin-right:auto}
 
-    .grid{display:grid;gap:18px;grid-template-columns:repeat(3,1fr);margin-top:48px}
-    @media(max-width:880px){.grid{grid-template-columns:1fr}}
-    .card{padding:26px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,rgba(255,255,255,0.025),rgba(255,255,255,0.005))}
-    .card .ico{width:38px;height:38px;border-radius:10px;background:var(--grad);display:grid;place-items:center;margin-bottom:18px;color:#0A0A14;font-weight:800}
-    .card h3{margin:0 0 8px;font-size:18px}
-    .card p{margin:0;color:var(--muted);font-size:15px}
+    /* Problem + phone */
+    .split{display:grid;grid-template-columns:1.05fr 0.95fr;gap:64px;align-items:center}
+    @media(max-width:880px){.split{grid-template-columns:1fr;gap:48px}}
+    .split p{color:var(--muted);font-size:19px;margin:22px 0 0}
+    .phone-stage{background:linear-gradient(180deg,var(--sand) 0%,var(--cream) 100%);border-radius:32px;padding:44px 0;display:flex;justify-content:center}
+    .phone{width:300px;border:10px solid var(--ink);border-radius:44px;background:var(--cream);padding:18px 14px 22px;box-shadow:0 30px 60px -30px rgba(40,25,10,0.55)}
+    .phone .notch{width:96px;height:22px;background:var(--ink);border-radius:999px;margin:-8px auto 14px}
+    .phone .bar{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:700;margin-bottom:12px}
+    .phone .bar span{color:var(--purple);background:var(--purple-soft);padding:3px 9px;border-radius:999px;font-size:11px}
+    .c{background:var(--paper);border-radius:16px;padding:12px;margin-bottom:10px;font-size:12.5px;line-height:1.45;border:1px solid var(--line)}
+    .c .h{display:flex;align-items:center;gap:8px;margin-bottom:6px;font-weight:700;font-size:12px}
+    .c .h b{width:22px;height:22px;border-radius:50%;background:var(--purple);color:#fff;display:grid;place-items:center;font-size:10px}
+    .c .h em{margin-left:auto;font-style:normal;font-size:10px;font-weight:700;color:var(--purple);background:var(--purple-soft);padding:2px 8px;border-radius:999px}
+    .c .reply{margin-top:8px;padding:9px 10px;border-radius:12px;background:var(--purple-soft);color:var(--ink)}
+    .c .send{display:inline-block;margin-top:8px;background:var(--purple);color:#fff;font-weight:600;font-size:11px;padding:6px 12px;border-radius:999px}
+    .c.quiet{opacity:0.55}
 
-    /* Steps */
-    .steps{display:grid;gap:18px;grid-template-columns:repeat(3,1fr);margin-top:48px;counter-reset:step}
-    @media(max-width:880px){.steps{grid-template-columns:1fr}}
-    .step{padding:28px;border:1px solid var(--line);border-radius:16px;position:relative}
-    .step::before{counter-increment:step;content:counter(step);position:absolute;top:-18px;left:24px;width:34px;height:34px;border-radius:10px;background:var(--grad);color:#0A0A14;font-weight:800;display:grid;place-items:center;font-size:15px}
-    .step h3{margin:8px 0 8px;font-size:18px}
-    .step p{margin:0;color:var(--muted);font-size:15px}
+    /* Cards */
+    .soft{background:var(--cream)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:52px}
+    @media(max-width:880px){.cards{grid-template-columns:1fr}}
+    .card{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:28px;min-height:230px;display:flex;flex-direction:column}
+    .card .num{width:44px;height:44px;border-radius:50%;background:var(--purple-soft);color:var(--purple);display:grid;place-items:center;font-weight:800;font-family:"Archivo",sans-serif;margin-bottom:28px}
+    .card h3{font-size:21px;font-weight:700;letter-spacing:-0.01em;margin-bottom:10px}
+    .card p{margin:0;color:var(--muted);font-size:16px}
 
-    /* Trust callout */
-    .trust{margin-top:52px;border:1px solid var(--line);border-radius:18px;padding:30px 32px;display:flex;gap:18px;align-items:flex-start;background:linear-gradient(180deg,rgba(91,127,255,0.06),rgba(164,91,255,0.04))}
-    .trust .ico{flex:none;width:42px;height:42px;border-radius:12px;background:var(--grad);display:grid;place-items:center;font-weight:800;color:#0A0A14}
-    .trust h3{margin:0 0 8px;font-size:18px}
-    .trust p{margin:0;color:var(--muted);font-size:15px}
+    /* Link panel */
+    .panel{display:flex;align-items:center;justify-content:space-between;gap:32px;background:linear-gradient(120deg,var(--sand) 0%,var(--cream) 100%);border-radius:32px;padding:48px 52px}
+    .panel h2{font-size:clamp(28px,3.2vw,40px);max-width:640px}
+    .panel p{color:var(--muted);margin:12px 0 0;font-size:18px}
+    .arrow{flex:none;width:72px;height:72px;border-radius:50%;background:var(--purple);color:#fff;display:grid;place-items:center;font-size:28px;transition:transform .2s}
+    .panel:hover .arrow{transform:rotate(-45deg)}
+    @media(max-width:720px){.panel{flex-direction:column;align-items:flex-start;padding:36px 28px}}
 
     /* FAQ */
-    details{border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px;background:rgba(255,255,255,0.02)}
-    details[open]{background:rgba(91,127,255,0.05)}
-    summary{cursor:pointer;font-weight:600;list-style:none}
+    .faq{max-width:820px;margin:0 auto}
+    .faq h2{text-align:center;margin-bottom:40px}
+    details{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:20px 26px;margin-bottom:12px}
+    summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
     summary::-webkit-details-marker{display:none}
-    summary::after{content:"+";float:right;color:var(--muted);transition:transform 0.2s}
-    details[open] summary::after{content:"−"}
-    details p{color:var(--muted);margin:14px 0 0;font-size:15px}
+    summary::after{content:"+";flex:none;width:28px;height:28px;border-radius:50%;background:var(--purple-soft);color:var(--purple);display:grid;place-items:center;font-weight:700}
+    details[open] summary::after{content:"\2212"}
+    details p{color:var(--muted);margin:14px 0 0;font-size:16px}
+    details a{text-decoration:underline}
 
-    /* CTA section */
-    .final{text-align:center;padding:120px 0}
-    .final h2{margin-bottom:14px}
-    form.waitlist{margin:32px auto 0;max-width:480px;display:flex;gap:8px;flex-wrap:wrap}
-    form.waitlist input[type=email]{flex:1;min-width:220px;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,0.04);color:var(--ink);font-size:15px;font-family:inherit}
-    form.waitlist input[type=email]:focus{outline:none;border-color:rgba(91,127,255,0.6)}
-    form.waitlist button{flex:none}
-    .form-note{margin-top:14px;font-size:13px;color:var(--muted)}
-    .thanks{display:none;margin-top:18px;padding:14px 18px;border-radius:12px;background:rgba(91,127,255,0.12);color:var(--ink);font-size:15px}
-    .thanks.show{display:block}
+    /* Final CTA */
+    .final{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--cream) 0%,var(--sand) 100%);text-align:center;padding:128px 0 clamp(150px,15vw,230px)}
+    .final h2{max-width:860px;margin:0 auto}
+    .final .ghost{position:absolute;left:50%;bottom:-0.18em;transform:translateX(-50%);font-family:"Archivo",sans-serif;font-weight:800;font-size:clamp(52px,11.5vw,170px);letter-spacing:-0.04em;color:rgba(255,255,255,0.6);white-space:nowrap;pointer-events:none;user-select:none}
+    .final .wrap{position:relative}
+    .final .sub{margin:16px auto 34px}
 
     /* Footer */
-    footer{border-top:1px solid var(--line);padding:48px 0 60px;color:var(--muted);font-size:14px}
+    footer{background:var(--ink);color:rgba(251,244,232,0.7);padding:40px 0;font-size:14px}
     .foot{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
-    .foot-links{display:flex;gap:22px}
-    .foot-links a:hover{color:var(--ink)}
-      /* Waitlist */
-    .hero form.waitlist{margin-top:0}
-    .problem p{color:var(--muted);font-size:18px;max-width:720px;margin:0}
-    .link-card{display:block;margin-top:8px;padding:30px 32px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(91,127,255,0.06),rgba(164,91,255,0.04))}
-    .link-card:hover{border-color:rgba(255,255,255,0.25)}
-    .link-card h2{margin-bottom:10px}
-    .link-card .go{display:inline-block;margin-top:14px;font-weight:600;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .form-error{display:none;margin-top:14px;font-size:14px;color:#FFB4B4}
-    .form-error.show{display:block}
-    .proof{margin:22px auto 0;max-width:520px;font-size:15px;color:var(--ink);opacity:0.85}
+    .foot-links{display:flex;gap:22px;flex-wrap:wrap}
+    .foot-links a:hover{color:var(--cream)}
   </style>
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap nav-row">
-    <a class="brand" href="/">
-      <svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stop-color="#5BC0FF"/><stop offset="55%" stop-color="#5B7FFF"/><stop offset="100%" stop-color="#A45BFF"/>
-        </linearGradient></defs>
-        <path d="M250 270 L640 270 Q720 270 720 350 L720 560 Q720 640 640 640 L360 640 L280 740 L290 640 Q230 638 230 580 L230 350 Q230 270 310 270 Z" fill="none" stroke="url(#lg)" stroke-width="38" stroke-linejoin="round"/>
-        <line x1="305" y1="400" x2="640" y2="400" stroke="url(#lg)" stroke-width="34" stroke-linecap="round"/>
-        <line x1="305" y1="475" x2="600" y2="475" stroke="url(#lg)" stroke-width="34" stroke-linecap="round"/>
-        <line x1="305" y1="550" x2="540" y2="550" stroke="url(#lg)" stroke-width="34" stroke-linecap="round"/>
-        <line x1="720" y1="455" x2="900" y2="455" stroke="url(#lg)" stroke-width="38" stroke-linecap="round"/>
-        <polyline points="830,395 900,455 830,515" fill="none" stroke="url(#lg)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <span class="brand-name">CommentConvert</span>
-    </a>
-    <a class="cta" href="#waitlist">Join the waitlist</a>
+    <a class="brand" href="/"><svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        
+        <path d="M250 270 L640 270 Q720 270 720 350 L720 560 Q720 640 640 640 L360 640 L280 740 L290 640 Q230 638 230 580 L230 350 Q230 270 310 270 Z" fill="none" stroke="currentColor" stroke-width="38" stroke-linejoin="round"/>
+        <line x1="305" y1="400" x2="640" y2="400" stroke="currentColor" stroke-width="34" stroke-linecap="round"/>
+        <line x1="305" y1="475" x2="600" y2="475" stroke="currentColor" stroke-width="34" stroke-linecap="round"/>
+        <line x1="305" y1="550" x2="540" y2="550" stroke="currentColor" stroke-width="34" stroke-linecap="round"/>
+        <line x1="720" y1="455" x2="900" y2="455" stroke="currentColor" stroke-width="38" stroke-linecap="round"/>
+        <polyline points="830,395 900,455 830,515" fill="none" stroke="currentColor" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg><span>CommentConvert</span></a>
+    <nav class="nav-links">
+    </nav>
+    <a class="nav-cta" href="#waitlist">Join the waitlist</a>
   </div>
 </header>
 
@@ -172,39 +174,46 @@
 
 <section class="hero">
   <div class="wrap">
-    <h1>One cruel comment shouldn't decide whether you <span class="grad">post tomorrow.</span></h1>
+    <h1>One cruel comment <span class="bubble hidden-comment" aria-hidden="true"><span class="ava">&#10005;</span><span class="say"><span class="who">Filtered out</span><span class="what">Comment hidden</span></span><span class="tag">Bullying</span></span> shouldn't decide whether you post tomorrow.</h1>
     <p class="lede">CommentConvert hides the bullying and spam, so you can get back to replying to the people who want to hear from you.</p>
     <form class="waitlist" data-waitlist id="waitlist-hero">
       <input type="email" name="EMAIL" placeholder="you@yourbrand.com" required aria-label="Email address"/>
-      <button class="btn primary" type="submit">Join the waitlist</button>
+      <button type="submit">Join the waitlist</button>
     </form>
     <p class="form-note">Waitlist members get access first.</p>
-    <p class="proof">Built by a YouTube coach who's read thousands of creators' comment sections.</p>
     <p class="thanks">You're on the list. We'll email you the day CommentConvert opens.</p>
     <p class="form-error">That didn't go through. Please try again, or email contact@commentconvert.com.</p>
-  </div>
-</section>
 
-<section class="problem">
-  <div class="wrap">
-    <h2>Thick skin isn't the fix</h2>
-    <p>Most creators deal with it the same way. One comment gets under your skin, you tell yourself to toughen up, and then you quietly stop opening the comment section. That keeps the mean ones away, but it also hides the person asking about your offer and the viewer telling you which part of the video they wanted more of.</p>
+    <div class="strip">
+      <span class="proof">Built by a YouTube coach who's read thousands of creators' comment sections.</span>
+      <span class="platforms"><span><i></i>Instagram</span><span><i></i>Facebook</span><span><i></i>YouTube</span></span>
+    </div>
   </div>
 </section>
 
 <section>
+  <div class="wrap center">
+    <h2>Thick skin isn't the fix</h2>
+    <p class="sub" style="margin-top:22px;font-size:19px">Most creators deal with it the same way. One comment gets under your skin, you tell yourself to toughen up, and then you quietly stop opening the comment section. That keeps the mean ones away, but it also hides the person asking about your offer and the viewer telling you which part of the video they wanted more of.</p>
+  </div>
+</section>
+
+<section class="soft">
   <div class="wrap">
-    <h2>What you see instead</h2>
-    <div class="grid">
+    <h2 class="center">What you see instead</h2>
+    <div class="cards">
       <div class="card">
+        <span class="num">&#10005;</span>
         <h3>Bullying and spam stay out of sight</h3>
         <p>They're filtered into a separate folder you never have to open.</p>
       </div>
       <div class="card">
+        <span class="num">&#10003;</span>
         <h3>Useful feedback stays, even when it's blunt</h3>
         <p>A comment saying your audio was quiet is kept, because it helps you make the next video better.</p>
       </div>
       <div class="card">
+        <span class="num">&#8599;</span>
         <h3>Buyers come first, with a reply ready</h3>
         <p>High-intent comments sit at the top with a suggested reply, so answering takes seconds.</p>
       </div>
@@ -213,12 +222,13 @@
 </section>
 
 <section class="final" id="waitlist">
+  <div class="ghost" aria-hidden="true">CommentConvert</div>
   <div class="wrap">
     <h2>Start replying to your comments again.</h2>
-    <p class="sub" style="margin:0 auto">Join the waitlist and we'll email you the day CommentConvert opens.</p>
+    <p class="sub">Join the waitlist and we'll email you the day CommentConvert opens.</p>
     <form class="waitlist" data-waitlist id="waitlist-final">
       <input type="email" name="EMAIL" placeholder="you@yourbrand.com" required aria-label="Email address"/>
-      <button class="btn primary" type="submit">Join the waitlist</button>
+      <button type="submit">Join the waitlist</button>
     </form>
     <p class="thanks">You're on the list. We'll email you the day CommentConvert opens.</p>
     <p class="form-error">That didn't go through. Please try again, or email contact@commentconvert.com.</p>
@@ -243,12 +253,13 @@
   document.getElementById('yr').textContent = new Date().getFullYear();
 
   // Waitlist sign-ups go to the Brevo list "CommentConvert Waitlist"
-  // through a Brevo embedded form. Paste that form's action URL below.
+  // through the Brevo embedded form "CommentConvert Waitlist".
   var BREVO_FORM_URL = 'https://ae522b58.sibforms.com/serve/MUIFAEqo1dOdN7u_3YewlfrGlqG9GEI3GVsPmtLbDqY7ey7t2_NU9ZPsBqGtvrbHIk6bR_Mk3UrTQBKtW80ei5cUlrxCOoYlyxxA20TFgTXsu8STcWKexMZtIMIbEtjUvWONpnljum-oFnHvtT_AMGDuKWMBHcubFJ7X2utiXvYMtBZaUVQFruP5sCTPTgxzBt38leCkZhXFuUTn';
 
   document.querySelectorAll('form[data-waitlist]').forEach(function (form) {
-    var thanks = form.parentNode.querySelector('.thanks');
-    var error = form.parentNode.querySelector('.form-error');
+    var box = form.parentNode;
+    var thanks = box.querySelector('.thanks');
+    var error = box.querySelector('.form-error');
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       error.classList.remove('show');
@@ -258,7 +269,7 @@
       fetch(BREVO_FORM_URL, { method: 'POST', body: data, mode: 'no-cors' })
         .then(function () {
           form.style.display = 'none';
-          var note = form.parentNode.querySelector('.form-note');
+          var note = box.querySelector('.form-note');
           if (note) note.style.display = 'none';
           thanks.classList.add('show');
         })
