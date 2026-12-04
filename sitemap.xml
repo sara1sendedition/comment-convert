@@ -5,4 +5,10 @@
   <url><loc>https://commentconvert.com/privacy</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://commentconvert.com/terms</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://commentconvert.com/blog/</loc><lastmod>2026-12-04</lastmod></url>
+  <url>
+    <loc>https://commentconvert.com/blog/find-buyers-in-youtube-comments/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
