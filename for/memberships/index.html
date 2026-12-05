@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>CommentConvert for membership owners: find the people deciding whether to join</title>
+  <meta name="description" content="CommentConvert finds the comments from people weighing whether your membership fits their life, on Instagram, Facebook and YouTube, with a suggested reply for each one. Join the waitlist."/>
+  <link rel="icon" type="image/svg+xml" href="/logo.svg"/>
+  <meta property="og:title" content="CommentConvert for membership owners"/>
+  <meta property="og:description" content="Find the people deciding whether your membership fits their life, with a suggested reply for each one."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://commentconvert.com/for/memberships"/>
+  <link rel="canonical" href="https://commentconvert.com/for/memberships"/>
+  <link rel="preload" href="/fonts/archivo-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="stylesheet" href="/for/persona.css"/>
+</head>
+<body>
+
+<!-- Platform icons reused in the app screens -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="g-ig" viewBox="0 0 24 24"><rect x="2.75" y="2.75" width="18.5" height="18.5" rx="5.25" fill="none" stroke="#1a1a1a" stroke-width="2"/><circle cx="12" cy="12" r="4.25" fill="none" stroke="#1a1a1a" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="#1a1a1a"/></symbol>
+  <symbol id="g-yt" viewBox="0 0 24 24"><path fill="#FF0000" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8z"/><path fill="#FFFFFF" d="M9.6 15.6 15.8 12 9.6 8.4z"/></symbol>
+  <symbol id="g-fb" viewBox="0 0 24 24"><path fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></symbol>
+  <symbol id="cc-mark" viewBox="0 0 1024 1024"><path d="M250 270 L640 270 Q720 270 720 350 L720 560 Q720 640 640 640 L360 640 L280 740 L290 640 Q230 638 230 580 L230 350 Q230 270 310 270 Z" fill="none" stroke="currentColor" stroke-width="38" stroke-linejoin="round"/><line x1="305" y1="400" x2="640" y2="400" stroke="currentColor" stroke-width="34" stroke-linecap="round"/><line x1="305" y1="475" x2="600" y2="475" stroke="currentColor" stroke-width="34" stroke-linecap="round"/><line x1="305" y1="550" x2="540" y2="550" stroke="currentColor" stroke-width="34" stroke-linecap="round"/><line x1="720" y1="455" x2="900" y2="455" stroke="currentColor" stroke-width="38" stroke-linecap="round"/><polyline points="830,395 900,455 830,515" fill="none" stroke="currentColor" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="brand" href="/"><svg aria-hidden="true"><use href="#cc-mark"/></svg><span>CommentConvert</span></a>
+    <nav class="nav-links">
+      <a href="/blog/">Blog</a>
+      <a href="#inbox">The inbox</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="nav-cta" href="#waitlist">Join the waitlist</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Someone wants to join your membership, <span class="bubble" aria-hidden="true"><span class="ava">T</span><span class="say"><span class="who">@tara.breathes</span><span class="what">What if I miss the live classes?</span></span></span> and they're waiting to hear whether they'd fall behind.</h1>
+    <p class="lede">CommentConvert finds the people weighing whether your membership fits their life, so you can answer them between serving the members you already have.</p>
+    <form class="waitlist" data-waitlist id="waitlist-hero">
+      <input type="email" name="EMAIL" placeholder="you@yourmembership.com" required aria-label="Email address"/>
+      <button type="submit">Join the waitlist</button>
+    </form>
+    <p class="form-note">Waitlist members get access first.</p>
+    <p class="thanks">You're on the list. We'll email you the day CommentConvert opens.</p>
+    <p class="form-error">That didn't go through. Please try again, or email contact@commentconvert.com.</p>
+
+    <div class="strip">
+      <span class="proof">Built by a YouTube coach who's read thousands of creators' comment sections.</span>
+      <span class="platforms"><span><i></i>Instagram</span><span><i></i>Facebook</span><span><i></i>YouTube</span></span>
+    </div>
+  </div>
+</section>
+
+<section class="screen-section" id="inbox">
+  <div class="wrap">
+    <div class="screen-intro">
+      <h2>The people deciding whether to join rise to the top</h2>
+      <p>Interest often shows up as hesitation. A question about missing a live session might be about scheduling, or it might come from someone who wants to join and worries about falling behind. CommentConvert puts those comments at the top, each with a suggested reply that helps them picture an ordinary week inside.</p>
+    </div>
+
+    <div class="stage">
+      <div class="app" role="img" aria-label="The CommentConvert Comment inbox with the High-intent tab open. A comment from @tara.breathes asking what happens if she misses the live classes is selected, with a suggested reply ready to send.">
+        <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url">app.commentconvert.com/inbox</span><span class="spacer"></span></div>
+        <div class="topbar"><span class="logo"><svg aria-hidden="true"><use href="#cc-mark"/></svg>CommentConvert</span><span class="me"></span></div>
+        <div class="app-main">
+          <div class="app-head">
+            <h3>Comment inbox</h3>
+            <span class="sum"><b>1,036</b> comments<i>·</i><b>277</b> replies</span>
+          </div>
+          <div class="tabs"><span class="on">High-intent</span><span>Questions</span><span>Praise</span><span>Conversion-ready</span><span>All comments</span><span>Ignored</span></div>
+          <div class="chips"><span class="on">Filter</span><span class="div"></span><span class="on">All</span><span>Asked about joining</span><span>Asked a question</span><span>Shared progress</span><span>Other</span></div>
+
+          <div class="pane">
+            <ul class="list">
+              <li class="sel">
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-ig"/></svg><span>@tara.breathes</span></span><span class="when">Dec 1, 2026, 7:42 PM</span></div>
+                <p class="ctext">What happens if I miss the live classes? I work shifts, so some weeks I can't make any of them.</p>
+                <div class="reason"><span>Asked about joining</span><em>Follower</em></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-yt"/></svg><span>@gregmoves</span></span><span class="when">Dec 2, 2026, 6:15 AM</span></div>
+                <p class="ctext">Can I join as a complete beginner? I can't touch my toes and I'm worried I'd slow everyone down.</p>
+                <div class="reason"><span>Asked a question</span></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-fb"/></svg><span>@nadia.h</span></span><span class="when">Dec 2, 2026, 9:03 PM</span></div>
+                <p class="ctext">How much time does it take each week? I have two little kids and maybe 20 minutes a day.</p>
+                <div class="reason"><span>Asked about joining</span><em>Not a follower</em></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-ig"/></svg><span>@lou.flows</span></span><span class="when">Dec 3, 2026, 12:20 PM</span></div>
+                <p class="ctext">Three months in and I held crow pose for the first time this morning. This group keeps me showing up.</p>
+                <div class="reason"><span>Shared progress</span><em>Follower</em></div>
+              </li>
+            </ul>
+            <div class="detail">
+              <p class="small">Instagram comment</p>
+              <div class="by"><svg class="glyph" style="width:20px;height:20px"><use href="#g-ig"/></svg>@tara.breathes <em>4 comments · Follower</em></div>
+              <p class="big">What happens if I miss the live classes? I work shifts, so some weeks I can't make any of them.</p>
+              <div class="post">
+                <span class="thumb" style="background:linear-gradient(135deg,#5B4B6E,#D9A88B)"></span>
+                <span><span class="lbl">Post</span><span class="ttl">What a week inside the studio looks like with only 20 minutes a day</span></span>
+              </div>
+              <h4>Suggested reply</h4>
+              <div class="draft">Hi Tara, you won't fall behind. Every live class is recorded and goes into the library the same day, and lots of members practice mostly from the replays. The shift workers in our group usually pick two or three replays a week. If you'd like a feel for it first, the free week is linked in my bio.</div>
+              <div class="actions"><span class="send">Send reply</span><span class="q">Skip</span><span class="q">Ignore</span><span class="q">Save as testimonial</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen-section soft" id="audience">
+  <div class="wrap">
+    <div class="screen-intro">
+      <h2>See the worries that come up before people join</h2>
+      <p>Audience insights groups the concerns that keep showing up across your posts, so you know what to explain before someone talks themselves out of joining, and which members' progress is worth celebrating.</p>
+    </div>
+
+    <div class="stage">
+      <div class="app" role="img" aria-label="The CommentConvert Audience insights page. The selected theme, Worried about falling behind if they miss live classes, shows example comments, the posts they came from and a suggested next step.">
+        <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url">app.commentconvert.com/audience</span><span class="spacer"></span></div>
+        <div class="topbar"><span class="logo"><svg aria-hidden="true"><use href="#cc-mark"/></svg>CommentConvert</span><span class="me"></span></div>
+        <div class="app-main">
+          <div class="app-head"><div><h3>Audience insights</h3><p class="app-sub">What keeps coming up in your comments?</p></div></div>
+          <div class="tabs"><span class="on">All</span><span>Opportunities</span><span>Objections</span><span>Positive signals</span><span>Testimonials</span></div>
+
+          <div class="pane insights">
+            <div>
+              <p class="themes-h">Recurring themes</p>
+              <ul class="list themes" style="border-right:0">
+                <li class="sel"><b>Worried about falling behind if they miss live classes</b><small>16 comments across 5 posts</small></li>
+                <li><b>Asking how much time it takes each week</b><small>11 comments across 4 posts</small></li>
+                <li><b>Wondering if beginners can keep up</b><small>10 comments across 4 posts</small></li>
+                <li><b>Members sharing their progress</b><small>13 comments across 7 posts</small></li>
+              </ul>
+            </div>
+            <div class="detail" style="border-left:1px solid var(--a-line)">
+              <p class="big" style="margin:0">Worried about falling behind if they miss live classes</p>
+              <p class="small" style="margin-top:4px">16 comments across 5 posts</p>
+              <p class="small" style="margin-top:20px">Example comments</p>
+              <div class="ex first"><p>"What happens if I miss the live classes? I work shifts."</p><small>@tara.breathes · Instagram</small></div>
+              <div class="ex rest"><p>"Do the replays stay up, or do they disappear after a few days?"</p><small>@jo.ellis · YouTube</small></div>
+              <div class="ex rest"><p>"I'd love to join, but I travel a lot and I'd hate to pay for classes I can't attend."</p><small>@mira.p · Instagram</small></div>
+              <span class="viewall">View matching comments →</span>
+              <div class="related">
+                <p class="small">Related posts</p>
+                <div class="r"><span class="thumb sm" style="background:linear-gradient(135deg,#5B4B6E,#D9A88B)"></span><span><b>What a week inside the studio looks like with only 20 minutes a day</b><small>6 of these comments</small></span></div>
+                <div class="r"><span class="thumb sm" style="background:linear-gradient(135deg,#3F5B5A,#C7B79A)"></span><span><b>How our replay library works</b><small>4 of these comments</small></span></div>
+              </div>
+              <div class="nextstep"><b>Suggested next step</b><p>Post a short tour of the replay library and one member's week built entirely from replays, so shift workers and travelers can see it working for someone like them.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2 class="center">How it works</h2>
+    <div class="cards">
+      <div class="card">
+        <span class="num">1</span>
+        <h3>Connect your channels</h3>
+        <p>You sign in with Instagram, Facebook or YouTube's official login, so you never share a password.</p>
+      </div>
+      <div class="card">
+        <span class="num">2</span>
+        <h3>Questions about joining rise to the top</h3>
+        <p>Questions about time commitment, joining as a beginner and missing live sessions are sorted above the praise and the small talk.</p>
+      </div>
+      <div class="card">
+        <span class="num">3</span>
+        <h3>Start from a suggested reply</h3>
+        <p>Each high-intent comment comes with a reply written in your voice. Edit it, then send it. Nothing posts unless you hit send.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <a class="panel" href="/negative-comments">
+      <div>
+        <h2>One harsh comment making you hesitate to post again?</h2>
+        <p>You can reply to the good ones without ever seeing the mean ones.</p>
+      </div>
+      <span class="arrow" aria-label="See how CommentConvert filters out bullying and spam">&#8599;</span>
+    </a>
+  </div>
+</section>
+
+<section class="soft" id="faq">
+  <div class="wrap faq">
+    <h2>Everything you'd want to ask before connecting an account.</h2>
+    <details>
+        <summary>Will CommentConvert post replies for me automatically?</summary>
+        <p>No. CommentConvert generates draft replies for you to review. Nothing is published unless you explicitly take action, and even then, only on platforms whose APIs support that, with your prior consent.</p>
+      </details>
+      <details>
+        <summary>What data does CommentConvert access?</summary>
+        <p>The minimum needed to do its job: your basic account info from your platform login, and the comments on content you own or have authorized us to read. We do not access your DMs, video drafts, or analytics that are not required for the inbox to function. Full details are in our <a href="/privacy">Privacy Policy</a>.</p>
+      </details>
+      <details>
+        <summary>How does the AI learn my voice?</summary>
+        <p>By looking at example replies you mark as "yes, that sounds like me." Drafts improve as you use the product. We do not train on your data to build models for other customers.</p>
+      </details>
+      <details>
+        <summary>Can I disconnect my account at any time?</summary>
+        <p>Yes. You can revoke access from inside CommentConvert or from your platform's connected-apps settings. When you do, we delete the access tokens immediately and your stored comment data on the schedule outlined in our Privacy Policy.</p>
+      </details>
+      <details>
+        <summary>Which platforms are supported?</summary>
+        <p>CommentConvert works with Instagram, Facebook and YouTube. TikTok does not let apps pull comments, so we cannot offer TikTok comment replies.</p>
+      </details>
+  </div>
+</section>
+
+<section class="final" id="waitlist">
+  <div class="ghost" aria-hidden="true">CommentConvert</div>
+  <div class="wrap">
+    <h2>Be ready for the next person deciding whether to join.</h2>
+    <p class="sub">Join the waitlist and we'll email you the day CommentConvert opens.</p>
+    <form class="waitlist" data-waitlist id="waitlist-final">
+      <input type="email" name="EMAIL" placeholder="you@yourmembership.com" required aria-label="Email address"/>
+      <button type="submit">Join the waitlist</button>
+    </form>
+    <p class="thanks">You're on the list. We'll email you the day CommentConvert opens.</p>
+    <p class="form-error">That didn't go through. Please try again, or email contact@commentconvert.com.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© <span id="yr">2026</span> CommentConvert</div>
+    <div class="foot-links">
+      <a href="/negative-comments">Negative comments</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="mailto:contact@commentconvert.com">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Waitlist sign-ups go to the Brevo list "CommentConvert Waitlist"
+  // through the Brevo embedded form "CommentConvert Waitlist".
+  var BREVO_FORM_URL = 'https://ae522b58.sibforms.com/serve/MUIFAEqo1dOdN7u_3YewlfrGlqG9GEI3GVsPmtLbDqY7ey7t2_NU9ZPsBqGtvrbHIk6bR_Mk3UrTQBKtW80ei5cUlrxCOoYlyxxA20TFgTXsu8STcWKexMZtIMIbEtjUvWONpnljum-oFnHvtT_AMGDuKWMBHcubFJ7X2utiXvYMtBZaUVQFruP5sCTPTgxzBt38leCkZhXFuUTn';
+
+  document.querySelectorAll('form[data-waitlist]').forEach(function (form) {
+    var box = form.parentNode;
+    var thanks = box.querySelector('.thanks');
+    var error = box.querySelector('.form-error');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      error.classList.remove('show');
+      var data = new FormData(form);
+      data.append('email_address_check', '');
+      data.append('locale', 'en');
+      fetch(BREVO_FORM_URL, { method: 'POST', body: data, mode: 'no-cors' })
+        .then(function () {
+          form.style.display = 'none';
+          var note = box.querySelector('.form-note');
+          if (note) note.style.display = 'none';
+          thanks.classList.add('show');
+        })
+        .catch(function () { error.classList.add('show'); });
+    });
+  });
+</script>
+</body>
+</html>

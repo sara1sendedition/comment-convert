@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>CommentConvert for product sellers: find the buying questions in your comments</title>
+  <meta name="description" content="CommentConvert finds the questions shoppers ask right before they buy on Instagram, Facebook and YouTube, with a suggested reply for each one. Built for product sellers. Join the waitlist."/>
+  <link rel="icon" type="image/svg+xml" href="/logo.svg"/>
+  <meta property="og:title" content="CommentConvert for product sellers"/>
+  <meta property="og:description" content="Find the questions shoppers ask right before they buy, with a suggested reply for each one."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://commentconvert.com/for/product-sellers"/>
+  <link rel="canonical" href="https://commentconvert.com/for/product-sellers"/>
+  <link rel="preload" href="/fonts/archivo-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="stylesheet" href="/for/persona.css"/>
+</head>
+<body>
+
+<!-- Platform icons reused in the app screens -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="g-ig" viewBox="0 0 24 24"><rect x="2.75" y="2.75" width="18.5" height="18.5" rx="5.25" fill="none" stroke="#1a1a1a" stroke-width="2"/><circle cx="12" cy="12" r="4.25" fill="none" stroke="#1a1a1a" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="#1a1a1a"/></symbol>
+  <symbol id="g-yt" viewBox="0 0 24 24"><path fill="#FF0000" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8z"/><path fill="#FFFFFF" d="M9.6 15.6 15.8 12 9.6 8.4z"/></symbol>
+  <symbol id="g-fb" viewBox="0 0 24 24"><path fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></symbol>
+  <symbol id="cc-mark" viewBox="0 0 1024 1024"><path d="M250 270 L640 270 Q720 270 720 350 L720 560 Q720 640 640 640 L360 640 L280 740 L290 640 Q230 638 230 580 L230 350 Q230 270 310 270 Z" fill="none" stroke="currentColor" stroke-width="38" stroke-linejoin="round"/><line x1="305" y1="400" x2="640" y2="400" stroke="currentColor" stroke-width="34" stroke-linecap="round"/><line x1="305" y1="475" x2="600" y2="475" stroke="currentColor" stroke-width="34" stroke-linecap="round"/><line x1="305" y1="550" x2="540" y2="550" stroke="currentColor" stroke-width="34" stroke-linecap="round"/><line x1="720" y1="455" x2="900" y2="455" stroke="currentColor" stroke-width="38" stroke-linecap="round"/><polyline points="830,395 900,455 830,515" fill="none" stroke="currentColor" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap nav-row">
+    <a class="brand" href="/"><svg aria-hidden="true"><use href="#cc-mark"/></svg><span>CommentConvert</span></a>
+    <nav class="nav-links">
+      <a href="/blog/">Blog</a>
+      <a href="#inbox">The inbox</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="nav-cta" href="#waitlist">Join the waitlist</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>A shopper asked if it fits under an airplane seat, <span class="bubble" aria-hidden="true"><span class="ava">P</span><span class="say"><span class="who">@priya.packs</span><span class="what">Does it fit under the seat?</span></span></span> and that question means they're close to buying.</h1>
+    <p class="lede">CommentConvert finds the questions shoppers ask right before they buy, so you can answer them between packing orders.</p>
+    <form class="waitlist" data-waitlist id="waitlist-hero">
+      <input type="email" name="EMAIL" placeholder="you@yourshop.com" required aria-label="Email address"/>
+      <button type="submit">Join the waitlist</button>
+    </form>
+    <p class="form-note">Waitlist members get access first.</p>
+    <p class="thanks">You're on the list. We'll email you the day CommentConvert opens.</p>
+    <p class="form-error">That didn't go through. Please try again, or email contact@commentconvert.com.</p>
+
+    <div class="strip">
+      <span class="proof">Built by a YouTube coach who's read thousands of creators' comment sections.</span>
+      <span class="platforms"><span><i></i>Instagram</span><span><i></i>Facebook</span><span><i></i>YouTube</span></span>
+    </div>
+  </div>
+</section>
+
+<section class="screen-section" id="inbox">
+  <div class="wrap">
+    <div class="screen-intro">
+      <h2>Buying questions rise above the reactions</h2>
+      <p>Shoppers rarely ask where to buy. They ask whether the bag fits a laptop or which size to get, and those short questions are easy to miss in a thread full of reactions to the video. CommentConvert puts them at the top, each with a suggested reply you can check against the product details before it posts.</p>
+    </div>
+
+    <div class="stage">
+      <div class="app" role="img" aria-label="The CommentConvert Comment inbox with the High-intent tab open. A comment from @priya.packs asking if the bag fits under an airplane seat is selected, with a suggested reply ready to send.">
+        <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url">app.commentconvert.com/inbox</span><span class="spacer"></span></div>
+        <div class="topbar"><span class="logo"><svg aria-hidden="true"><use href="#cc-mark"/></svg>CommentConvert</span><span class="me"></span></div>
+        <div class="app-main">
+          <div class="app-head">
+            <h3>Comment inbox</h3>
+            <span class="sum"><b>2,947</b> comments<i>·</i><b>418</b> replies</span>
+          </div>
+          <div class="tabs"><span class="on">High-intent</span><span>Questions</span><span>Praise</span><span>Conversion-ready</span><span>All comments</span><span>Ignored</span></div>
+          <div class="chips"><span class="on">Filter</span><span class="div"></span><span class="on">All</span><span>Asked about your product</span><span>Asked a question</span><span>Left praise</span><span>Other</span></div>
+
+          <div class="pane">
+            <ul class="list">
+              <li class="sel">
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-ig"/></svg><span>@priya.packs</span></span><span class="when">Dec 1, 2026, 7:42 PM</span></div>
+                <p class="ctext">Does this fit under an airplane seat? I'm trying to do carry-on only for a two-week trip.</p>
+                <div class="reason"><span>Asked about your product</span><em>Follower</em></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-yt"/></svg><span>@danwalksfar</span></span><span class="when">Dec 2, 2026, 6:15 AM</span></div>
+                <p class="ctext">Will a 16-inch MacBook fit in the laptop sleeve, or is it only made for the 14-inch?</p>
+                <div class="reason"><span>Asked a question</span></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-fb"/></svg><span>@mel.outdoors</span></span><span class="when">Dec 2, 2026, 9:03 PM</span></div>
+                <p class="ctext">Is the green one coming back in the 30L? I've been waiting since summer.</p>
+                <div class="reason"><span>Asked about your product</span><em>Not a follower</em></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-ig"/></svg><span>@sam.on.trains</span></span><span class="when">Dec 3, 2026, 12:20 PM</span></div>
+                <p class="ctext">Took mine through six countries this fall and the zips still look brand new. Worth every penny.</p>
+                <div class="reason"><span>Left praise</span><em>Follower</em></div>
+              </li>
+            </ul>
+            <div class="detail">
+              <p class="small">Instagram comment</p>
+              <div class="by"><svg class="glyph" style="width:20px;height:20px"><use href="#g-ig"/></svg>@priya.packs <em>2 comments · Follower</em></div>
+              <p class="big">Does this fit under an airplane seat? I'm trying to do carry-on only for a two-week trip.</p>
+              <div class="post">
+                <span class="thumb" style="background:linear-gradient(135deg,#3B4A3F,#B98E5F)"></span>
+                <span><span class="lbl">Post</span><span class="ttl">Everything I packed for 10 days in one 30L carry-on</span></span>
+              </div>
+              <h4>Suggested reply</h4>
+              <div class="draft">Hi Priya, yes! The 30L fits under the seat on most airlines, and plenty of customers use it for two-week trips. Packing cubes help a lot, and wearing your bulkiest shoes on the plane frees up room. If you tell me which airline you're flying, I'm happy to check the size limit for you.</div>
+              <div class="actions"><span class="send">Send reply</span><span class="q">Skip</span><span class="q">Ignore</span><span class="q">Save as testimonial</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="screen-section soft" id="audience">
+  <div class="wrap">
+    <div class="screen-intro">
+      <h2>See which questions keep coming up before people buy</h2>
+      <p>Audience insights groups the questions and doubts shoppers keep raising across your posts. If people keep asking whether the bag fits a laptop, you learn which detail your next video still needs to show.</p>
+    </div>
+
+    <div class="stage">
+      <div class="app" role="img" aria-label="The CommentConvert Audience insights page. The selected theme, Asking whether it fits under an airplane seat, shows example comments, the posts they came from and a suggested next step.">
+        <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url">app.commentconvert.com/audience</span><span class="spacer"></span></div>
+        <div class="topbar"><span class="logo"><svg aria-hidden="true"><use href="#cc-mark"/></svg>CommentConvert</span><span class="me"></span></div>
+        <div class="app-main">
+          <div class="app-head"><div><h3>Audience insights</h3><p class="app-sub">What keeps coming up in your comments?</p></div></div>
+          <div class="tabs"><span class="on">All</span><span>Opportunities</span><span>Objections</span><span>Positive signals</span><span>Testimonials</span></div>
+
+          <div class="pane insights">
+            <div>
+              <p class="themes-h">Recurring themes</p>
+              <ul class="list themes" style="border-right:0">
+                <li class="sel"><b>Asking whether it fits under an airplane seat</b><small>18 comments across 6 posts</small></li>
+                <li><b>Not sure a 16-inch laptop will fit</b><small>12 comments across 5 posts</small></li>
+                <li><b>Asking which size to get</b><small>9 comments across 4 posts</small></li>
+                <li><b>Worried the fabric won't hold up in the rain</b><small>6 comments across 3 posts</small></li>
+              </ul>
+            </div>
+            <div class="detail" style="border-left:1px solid var(--a-line)">
+              <p class="big" style="margin:0">Asking whether it fits under an airplane seat</p>
+              <p class="small" style="margin-top:4px">18 comments across 6 posts</p>
+              <p class="small" style="margin-top:20px">Example comments</p>
+              <div class="ex first"><p>"Does this fit under an airplane seat? I'm trying to do carry-on only."</p><small>@priya.packs · Instagram</small></div>
+              <div class="ex rest"><p>"Would this count as a personal item on budget airlines, or is it too deep?"</p><small>@lena.k · YouTube</small></div>
+              <div class="ex rest"><p>"Love it, but I don't want to get charged at the gate. What are the exact measurements?"</p><small>@jbrooks · Instagram</small></div>
+              <span class="viewall">View matching comments →</span>
+              <div class="related">
+                <p class="small">Related posts</p>
+                <div class="r"><span class="thumb sm" style="background:linear-gradient(135deg,#3B4A3F,#B98E5F)"></span><span><b>Everything I packed for 10 days in one 30L carry-on</b><small>7 of these comments</small></span></div>
+                <div class="r"><span class="thumb sm" style="background:linear-gradient(135deg,#4A5A6E,#D2B48C)"></span><span><b>30L vs 40L: which one should you get?</b><small>5 of these comments</small></span></div>
+              </div>
+              <div class="nextstep"><b>Suggested next step</b><p>Film the bag sliding under a real airline seat with a tape measure in the shot, so shoppers can check the fit for themselves.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2 class="center">How it works</h2>
+    <div class="cards">
+      <div class="card">
+        <span class="num">1</span>
+        <h3>Connect your channels</h3>
+        <p>You sign in with Instagram, Facebook or YouTube's official login, so you never share a password.</p>
+      </div>
+      <div class="card">
+        <span class="num">2</span>
+        <h3>Buying questions rise to the top</h3>
+        <p>Questions about fit, sizing, compatibility and restocks are sorted above the reactions and the small talk.</p>
+      </div>
+      <div class="card">
+        <span class="num">3</span>
+        <h3>Start from a suggested reply</h3>
+        <p>Each high-intent comment comes with a reply written in your voice. Check the product details, then send it. Nothing posts unless you hit send.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <a class="panel" href="/negative-comments">
+      <div>
+        <h2>One harsh comment making you hesitate to post again?</h2>
+        <p>You can reply to the good ones without ever seeing the mean ones.</p>
+      </div>
+      <span class="arrow" aria-label="See how CommentConvert filters out bullying and spam">&#8599;</span>
+    </a>
+  </div>
+</section>
+
+<section class="soft" id="faq">
+  <div class="wrap faq">
+    <h2>Everything you'd want to ask before connecting an account.</h2>
+    <details>
+        <summary>Will CommentConvert post replies for me automatically?</summary>
+        <p>No. CommentConvert generates draft replies for you to review. Nothing is published unless you explicitly take action, and even then, only on platforms whose APIs support that, with your prior consent.</p>
+      </details>
+      <details>
+        <summary>What data does CommentConvert access?</summary>
+        <p>The minimum needed to do its job: your basic account info from your platform login, and the comments on content you own or have authorized us to read. We do not access your DMs, video drafts, or analytics that are not required for the inbox to function. Full details are in our <a href="/privacy">Privacy Policy</a>.</p>
+      </details>
+      <details>
+        <summary>How does the AI learn my voice?</summary>
+        <p>By looking at example replies you mark as "yes, that sounds like me." Drafts improve as you use the product. We do not train on your data to build models for other customers.</p>
+      </details>
+      <details>
+        <summary>Can I disconnect my account at any time?</summary>
+        <p>Yes. You can revoke access from inside CommentConvert or from your platform's connected-apps settings. When you do, we delete the access tokens immediately and your stored comment data on the schedule outlined in our Privacy Policy.</p>
+      </details>
+      <details>
+        <summary>Which platforms are supported?</summary>
+        <p>CommentConvert works with Instagram, Facebook and YouTube. TikTok does not let apps pull comments, so we cannot offer TikTok comment replies.</p>
+      </details>
+  </div>
+</section>
+
+<section class="final" id="waitlist">
+  <div class="ghost" aria-hidden="true">CommentConvert</div>
+  <div class="wrap">
+    <h2>Be ready for the next shopper who asks if it'll fit.</h2>
+    <p class="sub">Join the waitlist and we'll email you the day CommentConvert opens.</p>
+    <form class="waitlist" data-waitlist id="waitlist-final">
+      <input type="email" name="EMAIL" placeholder="you@yourshop.com" required aria-label="Email address"/>
+      <button type="submit">Join the waitlist</button>
+    </form>
+    <p class="thanks">You're on the list. We'll email you the day CommentConvert opens.</p>
+    <p class="form-error">That didn't go through. Please try again, or email contact@commentconvert.com.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© <span id="yr">2026</span> CommentConvert</div>
+    <div class="foot-links">
+      <a href="/negative-comments">Negative comments</a>
+      <a href="/privacy">Privacy</a>
+      <a href="/terms">Terms</a>
+      <a href="mailto:contact@commentconvert.com">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // Waitlist sign-ups go to the Brevo list "CommentConvert Waitlist"
+  // through the Brevo embedded form "CommentConvert Waitlist".
+  var BREVO_FORM_URL = 'https://ae522b58.sibforms.com/serve/MUIFAEqo1dOdN7u_3YewlfrGlqG9GEI3GVsPmtLbDqY7ey7t2_NU9ZPsBqGtvrbHIk6bR_Mk3UrTQBKtW80ei5cUlrxCOoYlyxxA20TFgTXsu8STcWKexMZtIMIbEtjUvWONpnljum-oFnHvtT_AMGDuKWMBHcubFJ7X2utiXvYMtBZaUVQFruP5sCTPTgxzBt38leCkZhXFuUTn';
+
+  document.querySelectorAll('form[data-waitlist]').forEach(function (form) {
+    var box = form.parentNode;
+    var thanks = box.querySelector('.thanks');
+    var error = box.querySelector('.form-error');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      error.classList.remove('show');
+      var data = new FormData(form);
+      data.append('email_address_check', '');
+      data.append('locale', 'en');
+      fetch(BREVO_FORM_URL, { method: 'POST', body: data, mode: 'no-cors' })
+        .then(function () {
+          form.style.display = 'none';
+          var note = box.querySelector('.form-note');
+          if (note) note.style.display = 'none';
+          thanks.classList.add('show');
+        })
+        .catch(function () { error.classList.add('show'); });
+    });
+  });
+</script>
+</body>
+</html>
