@@ -161,6 +161,8 @@
     .foot-links a:hover{color:var(--cream)}
   .strip-api{justify-content:center;gap:16px}
 @media(max-width:720px){.strip-api{justify-content:flex-start}}
+.panel-cta{display:inline-flex;align-items:center;gap:8px;margin-top:24px;background:var(--purple);color:#fff;font-weight:600;font-size:16px;padding:12px 22px;border-radius:999px;transition:background .2s}
+.panel:hover .panel-cta{background:var(--purple-dark)}
 </style>
 </head>
 <body>
@@ -276,9 +278,9 @@
     <a class="panel" href="/negative-comments">
       <div>
         <h2>Stopped reading your comments because of one cruel one?</h2>
-        <p>You can reply to the good ones without ever seeing the mean ones.</p>
+        <p>CommentConvert hides the spam and bullying, keeps the feedback that helps you improve, and puts the comments that matter most at the top.</p>
+        <span class="panel-cta">See how the filter works &rarr;</span>
       </div>
-      <span class="arrow" aria-label="See how CommentConvert filters out bullying and spam">&#8599;</span>
     </a>
   </div>
 </section>
