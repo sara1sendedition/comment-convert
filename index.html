@@ -163,9 +163,116 @@
 @media(max-width:720px){.strip-api{justify-content:flex-start}}
 .panel-cta{display:inline-flex;align-items:center;gap:8px;margin-top:24px;background:var(--purple);color:#fff;font-weight:600;font-size:16px;padding:12px 22px;border-radius:999px;transition:background .2s}
 .panel:hover .panel-cta{background:var(--purple-dark)}
+/* Audience tabs: app screens (scoped copy of /for/persona.css) */
+.demo .stage{background:linear-gradient(180deg,var(--sand) 0%,var(--cream) 100%);border-radius:32px;padding:clamp(18px,4vw,48px)}
+.demo .app{--a-canvas:#F7F6F3;--a-surface:#FFFFFF;--a-elev:#FAFAFA;--a-line:#E5E5E5;--a-line2:#D4D4D4;--a-fg:#111111;--a-muted:#757575;--a-faint:#9CA3AF;--a-accent:#54745C;--a-sel:#ECF3EE;
+      font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;letter-spacing:0;color:var(--a-fg);background:var(--a-canvas);border-radius:18px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(40,25,10,0.55),0 0 0 1px rgba(30,26,22,0.08);line-height:1.45;font-size:15px;text-align:left}
+.demo .app *{box-sizing:border-box}
+.demo .chrome{display:flex;align-items:center;gap:14px;padding:11px 16px;background:#EDEBE6;border-bottom:1px solid var(--a-line)}
+.demo .chrome .dots{display:flex;gap:7px}
+.demo .chrome .dots i{width:11px;height:11px;border-radius:50%;background:#D5D1C9;display:block}
+.demo .chrome .url{flex:1;max-width:420px;margin:0 auto;background:#fff;border-radius:999px;padding:5px 14px;font-size:12px;color:var(--a-muted);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.demo .chrome .spacer{width:47px}
+.demo .topbar{display:flex;align-items:center;justify-content:space-between;height:60px;padding:0 24px;border-bottom:1px solid var(--a-line)}
+.demo .topbar .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;letter-spacing:-0.01em}
+.demo .topbar .logo svg{width:30px;height:30px;color:var(--purple)}
+.demo .topbar .me{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#C9B8F2,#8E6BE3)}
+.demo .app-main{padding:28px 24px 32px}
+.demo .app-head{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.demo .app-head h3{font-family:"Inter",sans-serif;font-size:24px;font-weight:700;letter-spacing:-0.02em}
+.demo .app-head .sum{font-size:14px;color:var(--a-muted)}
+.demo .app-head .sum b{color:var(--a-fg);font-weight:600}
+.demo .app-head .sum i{font-style:normal;color:var(--a-faint);margin:0 8px}
+.demo .app-sub{margin:4px 0 0;font-size:15px;color:var(--a-muted)}
+.demo .tabs{display:flex;gap:6px;margin-top:24px;border-bottom:1px solid var(--a-line);overflow-x:auto;scrollbar-width:none}
+.demo .tabs::-webkit-scrollbar{display:none}
+.demo .tabs span{flex:none;margin-bottom:-1px;padding:8px 14px 12px;font-size:14.5px;font-weight:500;color:var(--a-muted);border-bottom:3px solid transparent;white-space:nowrap}
+.demo .tabs span.on{color:var(--a-accent);font-weight:600;border-color:var(--a-accent)}
+.demo .chips{display:flex;gap:8px;margin-top:12px;overflow-x:auto;scrollbar-width:none;padding:2px 0}
+.demo .chips::-webkit-scrollbar{display:none}
+.demo .chips span{flex:none;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:500;color:var(--a-muted);border:1px solid var(--a-line);background:var(--a-surface);white-space:nowrap}
+.demo .chips span.on{background:rgba(84,116,92,0.15);color:var(--a-accent);border-color:rgba(84,116,92,0.4);font-weight:600}
+.demo .chips .div{border:0;background:none;padding:0;width:1px;align-self:stretch;background:var(--a-line)}
+.demo .pane{margin-top:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);border:1px solid var(--a-line);border-radius:16px;background:var(--a-surface);overflow:hidden}
+.demo .pane.insights{grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr)}
+.demo .list{border-right:1px solid var(--a-line);margin:0;padding:0;list-style:none}
+.demo .list li{position:relative;padding:20px 22px;border-bottom:1px solid var(--a-line)}
+.demo .list li:last-child{border-bottom:0}
+.demo .list li.sel{background:var(--a-sel)}
+.demo .list li.sel::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--a-accent)}
+.demo .meta{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;color:var(--a-muted)}
+.demo .meta .who{display:flex;align-items:center;gap:8px;min-width:0}
+.demo .meta .who span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.demo .meta .when{flex:none;font-size:12.5px;color:var(--a-faint)}
+.demo .ctext{margin:8px 0 0;font-size:16.5px;font-weight:600;line-height:1.35;color:var(--a-fg)}
+.demo .reason{display:flex;align-items:center;gap:8px;margin-top:12px;flex-wrap:wrap}
+.demo .reason span{padding:4px 12px;border-radius:999px;background:rgba(229,229,229,0.6);font-size:12.5px;color:rgba(17,17,17,0.8)}
+.demo .reason em{font-style:normal;font-size:12px;color:var(--a-faint)}
+.demo .glyph{width:18px;height:18px;flex:none;display:block}
+.demo .detail{padding:28px 30px}
+.demo .detail .small{font-size:13.5px;color:var(--a-muted);margin:0}
+.demo .detail .by{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:15px;color:rgba(17,17,17,0.8)}
+.demo .detail .by em{font-style:normal;font-size:13.5px;color:var(--a-faint)}
+.demo .detail .big{margin:12px 0 0;font-size:25px;font-weight:700;line-height:1.2;letter-spacing:-0.02em}
+.demo .post{display:flex;align-items:center;gap:16px;margin-top:22px;padding:16px 0;border-top:1px solid var(--a-line);border-bottom:1px solid var(--a-line)}
+.demo .thumb{flex:none;width:112px;height:63px;border-radius:12px;position:relative;overflow:hidden}
+.demo .thumb::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 30%,rgba(255,255,255,0.35),transparent 55%)}
+.demo .thumb.sm{width:96px;height:54px;border-radius:9px}
+.demo .post .lbl{display:block;font-size:13.5px;color:var(--a-muted)}
+.demo .post .ttl{display:block;font-size:15px;font-weight:600;line-height:1.35}
+.demo .detail h4{font-family:"Inter",sans-serif;font-size:15px;font-weight:600;margin:22px 0 12px;letter-spacing:0}
+.demo .draft{border:1px solid var(--a-line2);border-radius:16px;padding:14px 16px;font-size:15px;line-height:1.55;background:var(--a-surface)}
+.demo .actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:16px}
+.demo .actions .send{background:var(--a-accent);color:#fff;font-weight:600;font-size:15px;padding:11px 22px;border-radius:12px}
+.demo .actions .q{color:var(--a-muted);font-size:14px;padding:10px 12px}
+.demo .actions .push{margin-left:auto}
+.demo .themes-h{margin:0;padding:20px 22px 12px;font-size:15px;font-weight:600;border-bottom:1px solid var(--a-line)}
+.demo .list.themes li{padding:16px 22px}
+.demo .list.themes b{display:block;font-size:15.5px;font-weight:600;line-height:1.35}
+.demo .list.themes small{display:block;margin-top:2px;font-size:13.5px;color:var(--a-muted)}
+.demo .ex{margin:16px 0 0}
+.demo .ex p{margin:0;font-weight:700;line-height:1.3}
+.demo .ex.first p{font-size:23px;letter-spacing:-0.02em}
+.demo .ex.rest p{font-size:17px}
+.demo .ex small{display:block;margin-top:3px;font-size:13.5px;color:var(--a-muted)}
+.demo .viewall{display:inline-block;margin-top:16px;font-size:14px;font-weight:600;color:var(--a-accent)}
+.demo .related{margin-top:22px;padding-top:18px;border-top:1px solid var(--a-line)}
+.demo .related .r{display:flex;align-items:center;gap:14px;padding:8px 0}
+.demo .related .r b{display:block;font-size:14px;font-weight:600;line-height:1.35}
+.demo .related .r small{display:block;font-size:12px;color:var(--a-faint);margin-top:2px}
+.demo .nextstep{margin-top:20px;border-radius:12px;background:var(--a-sel);padding:16px 20px}
+.demo .nextstep b{display:block;font-size:14px;font-weight:600}
+.demo .nextstep p{margin:4px 0 0;font-size:14px;line-height:1.55;color:rgba(17,17,17,0.8)}
+@media(max-width:900px){.demo .pane,.demo .pane.insights{grid-template-columns:1fr}
+.demo .list{border-right:0;border-bottom:1px solid var(--a-line)}
+.demo .detail{padding:24px 22px}}
+@media(max-width:560px){.demo .app-main{padding:22px 14px 24px}
+.demo .topbar{padding:0 14px}
+.demo .list li{padding:16px}
+.demo .app-head .sum{display:none}
+.demo .detail .big{font-size:22px}
+.demo .ex.first p{font-size:20px}
+.demo .chrome .url{font-size:11px}
+.demo .chrome .spacer{display:none}
+.demo .meta .when{display:none}}
+.demo-tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:40px 0 28px}
+.demo-tabs button{border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:15px;font-weight:600;padding:11px 20px;border-radius:999px;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.demo-tabs button:hover{border-color:var(--purple);color:var(--purple)}
+.demo-tabs button[aria-selected="true"]{background:var(--purple);border-color:var(--purple);color:#fff}
+.demo-tabs button:focus-visible{outline:3px solid var(--purple-soft);outline-offset:2px}
+.demo-panel[hidden]{display:none}
+.demo-more{display:inline-block;margin-top:22px;font-weight:600;color:var(--purple)}
+.demo-more:hover{color:var(--purple-dark)}
+@media(max-width:640px){.demo-tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none;margin-left:-24px;margin-right:-24px;padding:0 24px}.demo-tabs::-webkit-scrollbar{display:none}.demo-tabs button{flex:none;font-size:14px;padding:10px 16px}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="g-ig" viewBox="0 0 24 24"><rect x="2.75" y="2.75" width="18.5" height="18.5" rx="5.25" fill="none" stroke="#1a1a1a" stroke-width="2"/><circle cx="12" cy="12" r="4.25" fill="none" stroke="#1a1a1a" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="#1a1a1a"/></symbol>
+  <symbol id="g-yt" viewBox="0 0 24 24"><path fill="#FF0000" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8z"/><path fill="#FFFFFF" d="M9.6 15.6 15.8 12 9.6 8.4z"/></symbol>
+  <symbol id="g-fb" viewBox="0 0 24 24"><path fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></symbol>
+  <symbol id="cc-mark" viewBox="0 0 1024 1024"><path d="M250 270 L640 270 Q720 270 720 350 L720 560 Q720 640 640 640 L360 640 L280 740 L290 640 Q230 638 230 580 L230 350 Q230 270 310 270 Z" fill="none" stroke="currentColor" stroke-width="38" stroke-linejoin="round"/><line x1="305" y1="400" x2="640" y2="400" stroke="currentColor" stroke-width="34" stroke-linecap="round"/><line x1="305" y1="475" x2="600" y2="475" stroke="currentColor" stroke-width="34" stroke-linecap="round"/><line x1="305" y1="550" x2="540" y2="550" stroke="currentColor" stroke-width="34" stroke-linecap="round"/><line x1="720" y1="455" x2="900" y2="455" stroke="currentColor" stroke-width="38" stroke-linecap="round"/><polyline points="830,395 900,455 830,515" fill="none" stroke="currentColor" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
 
 <header class="nav">
   <div class="wrap nav-row">
@@ -261,14 +368,232 @@
   </div>
 </section>
 
-<section>
+<section class="demo-section">
   <div class="wrap">
     <h2 class="center">See the tool work for you</h2>
-    <div class="personas">
-      <a class="persona" href="/for/coaches"><h3>Coaches and consultants</h3><q>"Do you take total beginners? I'm 46 and I've never touched a barbell."</q><span class="go">See the coach inbox &rarr;</span></a>
-      <a class="persona" href="/for/product-sellers"><h3>Product sellers</h3><q>"Does this fit under an airplane seat? I'm trying to do carry-on only."</q><span class="go">See the shop inbox &rarr;</span></a>
-      <a class="persona" href="/for/memberships"><h3>Membership owners</h3><q>"What happens if I miss the live classes? I work shifts."</q><span class="go">See the membership inbox &rarr;</span></a>
-      <a class="persona" href="/for/course-creators"><h3>Course creators</h3><q>"Do I need to know Lightroom already, or does the course start from the basics?"</q><span class="go">See the course inbox &rarr;</span></a>
+    <div class="demo">
+      <div class="demo-tabs" role="tablist" aria-label="Choose what you sell">
+        <button type="button" role="tab" id="demo-tab-coaches" aria-controls="demo-coaches" aria-selected="true">Coaches and consultants</button>
+        <button type="button" role="tab" id="demo-tab-product-sellers" aria-controls="demo-product-sellers" aria-selected="false" tabindex="-1">Product sellers</button>
+        <button type="button" role="tab" id="demo-tab-memberships" aria-controls="demo-memberships" aria-selected="false" tabindex="-1">Membership owners</button>
+        <button type="button" role="tab" id="demo-tab-course-creators" aria-controls="demo-course-creators" aria-selected="false" tabindex="-1">Course creators</button>
+      </div>
+      <div class="demo-panel" role="tabpanel" id="demo-coaches" aria-labelledby="demo-tab-coaches">
+        <div class="stage">
+      <div class="app" role="img" aria-label="The CommentConvert Comment inbox with the High-intent tab open. A comment from @dana.lifts asking if the coach takes total beginners is selected, with a suggested reply ready to send.">
+        <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url">app.commentconvert.com/inbox</span><span class="spacer"></span></div>
+        <div class="topbar"><span class="logo"><svg aria-hidden="true"><use href="#cc-mark"/></svg>CommentConvert</span><span class="me"></span></div>
+        <div class="app-main">
+          <div class="app-head">
+            <h3>Comment inbox</h3>
+            <span class="sum"><b>1,284</b> comments<i>·</i><b>312</b> replies</span>
+          </div>
+          <div class="tabs"><span class="on">High-intent</span><span>Questions</span><span>Praise</span><span>Conversion-ready</span><span>All comments</span><span>Ignored</span></div>
+          <div class="chips"><span class="on">Filter</span><span class="div"></span><span class="on">All</span><span>Asked about coaching</span><span>Asked a question</span><span>Shared a result</span><span>Other</span></div>
+
+          <div class="pane">
+            <ul class="list">
+              <li class="sel">
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-ig"/></svg><span>@dana.lifts</span></span><span class="when">Dec 1, 2026, 7:42 PM</span></div>
+                <p class="ctext">Do you take total beginners? I'm 46 and I've never touched a barbell, but I'm tired of guessing at the gym.</p>
+                <div class="reason"><span>Asked about coaching</span><em>Follower</em></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-yt"/></svg><span>@marcus.travels</span></span><span class="when">Dec 2, 2026, 6:15 AM</span></div>
+                <p class="ctext">What does working with you look like week to week? I'm on the road for work about half of every month.</p>
+                <div class="reason"><span>Asked a question</span></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-fb"/></svg><span>@renee.okafor</span></span><span class="when">Dec 2, 2026, 9:03 PM</span></div>
+                <p class="ctext">Are you taking new 1:1 clients in January, or is there a waitlist?</p>
+                <div class="reason"><span>Asked about coaching</span><em>Not a follower</em></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-ig"/></svg><span>@jen.moves</span></span><span class="when">Dec 3, 2026, 12:20 PM</span></div>
+                <p class="ctext">Tried your warm-up before squats this week and my knees didn't ache for the first time in months. Thank you!</p>
+                <div class="reason"><span>Shared a result</span><em>Follower</em></div>
+              </li>
+            </ul>
+            <div class="detail">
+              <p class="small">Instagram comment</p>
+              <div class="by"><svg class="glyph" style="width:20px;height:20px"><use href="#g-ig"/></svg>@dana.lifts <em>3 comments · Follower</em></div>
+              <p class="big">Do you take total beginners? I'm 46 and I've never touched a barbell, but I'm tired of guessing at the gym.</p>
+              <div class="post">
+                <span class="thumb" style="background:linear-gradient(135deg,#2E3A46,#8A6F5A)"></span>
+                <span><span class="lbl">Post</span><span class="ttl">3 mistakes I see in almost every beginner's first month of lifting</span></span>
+              </div>
+              <h4>Suggested reply</h4>
+              <div class="draft">Hi Dana, yes! Most of the people I coach started exactly where you are, and 46 is a great age to start. We'd begin with the basic movements and light weights so you feel confident before a barbell ever comes into it. If you'd like to see whether we're a fit, there's a link to book a free call in my bio.</div>
+              <div class="actions"><span class="send">Send reply</span><span class="q">Skip</span><span class="q">Ignore</span><span class="q">Save as testimonial</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+        <a class="demo-more" href="/for/coaches">See more for coaches &rarr;</a>
+      </div>
+      <div class="demo-panel" role="tabpanel" id="demo-product-sellers" aria-labelledby="demo-tab-product-sellers" hidden>
+        <div class="stage">
+      <div class="app" role="img" aria-label="The CommentConvert Comment inbox with the High-intent tab open. A comment from @priya.packs asking if the bag fits under an airplane seat is selected, with a suggested reply ready to send.">
+        <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url">app.commentconvert.com/inbox</span><span class="spacer"></span></div>
+        <div class="topbar"><span class="logo"><svg aria-hidden="true"><use href="#cc-mark"/></svg>CommentConvert</span><span class="me"></span></div>
+        <div class="app-main">
+          <div class="app-head">
+            <h3>Comment inbox</h3>
+            <span class="sum"><b>2,947</b> comments<i>·</i><b>418</b> replies</span>
+          </div>
+          <div class="tabs"><span class="on">High-intent</span><span>Questions</span><span>Praise</span><span>Conversion-ready</span><span>All comments</span><span>Ignored</span></div>
+          <div class="chips"><span class="on">Filter</span><span class="div"></span><span class="on">All</span><span>Asked about your product</span><span>Asked a question</span><span>Left praise</span><span>Other</span></div>
+
+          <div class="pane">
+            <ul class="list">
+              <li class="sel">
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-ig"/></svg><span>@priya.packs</span></span><span class="when">Dec 1, 2026, 7:42 PM</span></div>
+                <p class="ctext">Does this fit under an airplane seat? I'm trying to do carry-on only for a two-week trip.</p>
+                <div class="reason"><span>Asked about your product</span><em>Follower</em></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-yt"/></svg><span>@danwalksfar</span></span><span class="when">Dec 2, 2026, 6:15 AM</span></div>
+                <p class="ctext">Will a 16-inch MacBook fit in the laptop sleeve, or is it only made for the 14-inch?</p>
+                <div class="reason"><span>Asked a question</span></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-fb"/></svg><span>@mel.outdoors</span></span><span class="when">Dec 2, 2026, 9:03 PM</span></div>
+                <p class="ctext">Is the green one coming back in the 30L? I've been waiting since summer.</p>
+                <div class="reason"><span>Asked about your product</span><em>Not a follower</em></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-ig"/></svg><span>@sam.on.trains</span></span><span class="when">Dec 3, 2026, 12:20 PM</span></div>
+                <p class="ctext">Took mine through six countries this fall and the zips still look brand new. Worth every penny.</p>
+                <div class="reason"><span>Left praise</span><em>Follower</em></div>
+              </li>
+            </ul>
+            <div class="detail">
+              <p class="small">Instagram comment</p>
+              <div class="by"><svg class="glyph" style="width:20px;height:20px"><use href="#g-ig"/></svg>@priya.packs <em>2 comments · Follower</em></div>
+              <p class="big">Does this fit under an airplane seat? I'm trying to do carry-on only for a two-week trip.</p>
+              <div class="post">
+                <span class="thumb" style="background:linear-gradient(135deg,#3B4A3F,#B98E5F)"></span>
+                <span><span class="lbl">Post</span><span class="ttl">Everything I packed for 10 days in one 30L carry-on</span></span>
+              </div>
+              <h4>Suggested reply</h4>
+              <div class="draft">Hi Priya, yes! The 30L fits under the seat on most airlines, and plenty of customers use it for two-week trips. Packing cubes help a lot, and wearing your bulkiest shoes on the plane frees up room. If you tell me which airline you're flying, I'm happy to check the size limit for you.</div>
+              <div class="actions"><span class="send">Send reply</span><span class="q">Skip</span><span class="q">Ignore</span><span class="q">Save as testimonial</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+        <a class="demo-more" href="/for/product-sellers">See more for product sellers &rarr;</a>
+      </div>
+      <div class="demo-panel" role="tabpanel" id="demo-memberships" aria-labelledby="demo-tab-memberships" hidden>
+        <div class="stage">
+      <div class="app" role="img" aria-label="The CommentConvert Comment inbox with the High-intent tab open. A comment from @tara.breathes asking what happens if she misses the live classes is selected, with a suggested reply ready to send.">
+        <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url">app.commentconvert.com/inbox</span><span class="spacer"></span></div>
+        <div class="topbar"><span class="logo"><svg aria-hidden="true"><use href="#cc-mark"/></svg>CommentConvert</span><span class="me"></span></div>
+        <div class="app-main">
+          <div class="app-head">
+            <h3>Comment inbox</h3>
+            <span class="sum"><b>1,036</b> comments<i>·</i><b>277</b> replies</span>
+          </div>
+          <div class="tabs"><span class="on">High-intent</span><span>Questions</span><span>Praise</span><span>Conversion-ready</span><span>All comments</span><span>Ignored</span></div>
+          <div class="chips"><span class="on">Filter</span><span class="div"></span><span class="on">All</span><span>Asked about joining</span><span>Asked a question</span><span>Shared progress</span><span>Other</span></div>
+
+          <div class="pane">
+            <ul class="list">
+              <li class="sel">
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-ig"/></svg><span>@tara.breathes</span></span><span class="when">Dec 1, 2026, 7:42 PM</span></div>
+                <p class="ctext">What happens if I miss the live classes? I work shifts, so some weeks I can't make any of them.</p>
+                <div class="reason"><span>Asked about joining</span><em>Follower</em></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-yt"/></svg><span>@gregmoves</span></span><span class="when">Dec 2, 2026, 6:15 AM</span></div>
+                <p class="ctext">Can I join as a complete beginner? I can't touch my toes and I'm worried I'd slow everyone down.</p>
+                <div class="reason"><span>Asked a question</span></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-fb"/></svg><span>@nadia.h</span></span><span class="when">Dec 2, 2026, 9:03 PM</span></div>
+                <p class="ctext">How much time does it take each week? I have two little kids and maybe 20 minutes a day.</p>
+                <div class="reason"><span>Asked about joining</span><em>Not a follower</em></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-ig"/></svg><span>@lou.flows</span></span><span class="when">Dec 3, 2026, 12:20 PM</span></div>
+                <p class="ctext">Three months in and I held crow pose for the first time this morning. This group keeps me showing up.</p>
+                <div class="reason"><span>Shared progress</span><em>Follower</em></div>
+              </li>
+            </ul>
+            <div class="detail">
+              <p class="small">Instagram comment</p>
+              <div class="by"><svg class="glyph" style="width:20px;height:20px"><use href="#g-ig"/></svg>@tara.breathes <em>4 comments · Follower</em></div>
+              <p class="big">What happens if I miss the live classes? I work shifts, so some weeks I can't make any of them.</p>
+              <div class="post">
+                <span class="thumb" style="background:linear-gradient(135deg,#5B4B6E,#D9A88B)"></span>
+                <span><span class="lbl">Post</span><span class="ttl">What a week inside the studio looks like with only 20 minutes a day</span></span>
+              </div>
+              <h4>Suggested reply</h4>
+              <div class="draft">Hi Tara, you won't fall behind. Every live class is recorded and goes into the library the same day, and lots of members practice mostly from the replays. The shift workers in our group usually pick two or three replays a week. If you'd like a feel for it first, the free week is linked in my bio.</div>
+              <div class="actions"><span class="send">Send reply</span><span class="q">Skip</span><span class="q">Ignore</span><span class="q">Save as testimonial</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+        <a class="demo-more" href="/for/memberships">See more for membership owners &rarr;</a>
+      </div>
+      <div class="demo-panel" role="tabpanel" id="demo-course-creators" aria-labelledby="demo-tab-course-creators" hidden>
+        <div class="stage">
+      <div class="app" role="img" aria-label="The CommentConvert Comment inbox with the High-intent tab open. A comment from @ari.shoots asking whether the course starts from the basics is selected, with a suggested reply ready to send.">
+        <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url">app.commentconvert.com/inbox</span><span class="spacer"></span></div>
+        <div class="topbar"><span class="logo"><svg aria-hidden="true"><use href="#cc-mark"/></svg>CommentConvert</span><span class="me"></span></div>
+        <div class="app-main">
+          <div class="app-head">
+            <h3>Comment inbox</h3>
+            <span class="sum"><b>3,412</b> comments<i>·</i><b>504</b> replies</span>
+          </div>
+          <div class="tabs"><span class="on">High-intent</span><span>Questions</span><span>Praise</span><span>Conversion-ready</span><span>All comments</span><span>Ignored</span></div>
+          <div class="chips"><span class="on">Filter</span><span class="div"></span><span class="on">All</span><span>Asked about your course</span><span>Asked a question</span><span>Left praise</span><span>Other</span></div>
+
+          <div class="pane">
+            <ul class="list">
+              <li class="sel">
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-yt"/></svg><span>@ari.shoots</span></span><span class="when">Dec 1, 2026, 7:42 PM</span></div>
+                <p class="ctext">Do I need to know Lightroom already, or does the course start from the basics?</p>
+                <div class="reason"><span>Asked about your course</span><em>Follower</em></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-ig"/></svg><span>@hannah.frames</span></span><span class="when">Dec 2, 2026, 6:15 AM</span></div>
+                <p class="ctext">Does it cover editing on a phone? I don't have a laptop yet.</p>
+                <div class="reason"><span>Asked a question</span></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-fb"/></svg><span>@jorge.lens</span></span><span class="when">Dec 2, 2026, 9:03 PM</span></div>
+                <p class="ctext">Do you give feedback on our edits, or is it videos only?</p>
+                <div class="reason"><span>Asked about your course</span><em>Not a follower</em></div>
+              </li>
+              <li>
+                <div class="meta"><span class="who"><svg class="glyph"><use href="#g-yt"/></svg><span>@kim.captures</span></span><span class="when">Dec 3, 2026, 12:20 PM</span></div>
+                <p class="ctext">Your free lesson on skin tones fixed the thing I've been fighting with for a year. Thank you!</p>
+                <div class="reason"><span>Left praise</span><em>Follower</em></div>
+              </li>
+            </ul>
+            <div class="detail">
+              <p class="small">YouTube comment</p>
+              <div class="by"><svg class="glyph" style="width:20px;height:20px"><use href="#g-yt"/></svg>@ari.shoots <em>2 comments · Follower</em></div>
+              <p class="big">Do I need to know Lightroom already, or does the course start from the basics?</p>
+              <div class="post">
+                <span class="thumb" style="background:linear-gradient(135deg,#2F3B52,#C98B6B)"></span>
+                <span><span class="lbl">Post</span><span class="ttl">Why your photos look flat, and the 3 sliders that fix it</span></span>
+              </div>
+              <h4>Suggested reply</h4>
+              <div class="draft">Hi Ari, no Lightroom experience needed. The first module walks through the whole layout before we touch a single slider, and most students start right where you are. If you'd like to check the pace first, the first two lessons are free on the course page linked in my bio.</div>
+              <div class="actions"><span class="send">Send reply</span><span class="q">Skip</span><span class="q">Ignore</span><span class="q">Save as testimonial</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+        <a class="demo-more" href="/for/course-creators">See more for course creators &rarr;</a>
+      </div>
     </div>
   </div>
 </section>
@@ -366,6 +691,21 @@
         .catch(function () { error.classList.add('show'); });
     });
   });
+</script>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.demo-tabs [role="tab"]'));
+  function show(t){
+    tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t);});
+    t.addEventListener('keydown',function(e){
+      var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0; if(!k)return;
+      var n=tabs[(i+k+tabs.length)%tabs.length]; show(n); n.focus(); e.preventDefault();
+    });
+  });
+})();
 </script>
 </body>
 </html>
