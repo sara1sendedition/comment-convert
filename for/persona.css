@@ -236,3 +236,5 @@
       .chrome .spacer{display:none}
       .meta .when{display:none}
     }
+.strip-api{justify-content:center;gap:16px}
+@media(max-width:720px){.strip-api{justify-content:flex-start}}
