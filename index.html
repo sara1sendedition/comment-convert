@@ -264,6 +264,54 @@
 .demo-more{display:inline-block;margin-top:22px;font-weight:600;color:var(--purple)}
 .demo-more:hover{color:var(--purple-dark)}
 @media(max-width:640px){.demo-tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none;margin-left:-24px;margin-right:-24px;padding:0 24px}.demo-tabs::-webkit-scrollbar{display:none}.demo-tabs button{flex:none;font-size:14px;padding:10px 16px}}
+
+/* Before / after slider */
+.ba-label{transition:opacity .2s}
+.ba-label .sm{display:none}
+.ba.hide-l .ba-label.l,.ba.hide-r .ba-label.r{opacity:0}
+@media(max-width:560px){.ba-label .lg{display:none}.ba-label .sm{display:inline}}
+.split .ba p{font-size:13.5px;color:inherit;margin:1px 0 0;line-height:1.45}
+.split .ba .ic p{margin:4px 0 0}
+.split .ba p.grp{margin:12px 0 6px;font-size:10.5px;color:var(--muted)}
+.ba-wrap{background:linear-gradient(180deg,var(--sand) 0%,var(--cream) 100%);border-radius:32px;padding:28px}
+.ba{position:relative;height:560px;border-radius:22px;overflow:hidden;user-select:none;-webkit-user-select:none;touch-action:pan-y;box-shadow:0 30px 60px -30px rgba(40,25,10,0.45);cursor:ew-resize}
+.ba-pane{position:absolute;inset:0;padding:18px 18px 22px;overflow:hidden;font-size:13.5px;line-height:1.45}
+.ba-before{background:#fff;color:#1f1f1f}
+.ba-after{background:var(--cream);clip-path:inset(0 0 0 var(--pos));-webkit-clip-path:inset(0 0 0 var(--pos))}
+.ba-top{display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:14px;margin:30px 0 12px}
+.ba-top .muted{color:#8a8a8a;font-weight:500}
+.ba-top .pill{color:var(--purple);background:var(--purple-soft);padding:3px 10px;border-radius:999px;font-size:11.5px}
+.ba b{flex:none;width:26px;height:26px;border-radius:50%;color:#fff;display:grid;place-items:center;font-size:11px;font-weight:700}
+.feed{list-style:none;margin:0;padding:0}
+.feed li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #f0f0f0}
+.feed .h{font-weight:600;font-size:12px;color:#606060}
+.feed p{margin:1px 0 0}
+.feed .act{font-size:11px;color:#9a9a9a}
+.blur{filter:blur(4px)}
+.ba-after .grp{margin:12px 0 6px;font-size:10.5px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted)}
+.ic{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:8px}
+.ic.hot{border-color:rgba(107,63,217,0.35);box-shadow:0 8px 20px -14px rgba(107,63,217,0.6)}
+.ic p{margin:4px 0 0}
+.ih{display:flex;align-items:center;gap:8px;font-weight:700;font-size:12px}
+.ih em{margin-left:auto;font-style:normal;font-size:10px;font-weight:700;color:var(--purple);background:var(--purple-soft);padding:2px 8px;border-radius:999px}
+.ih em.q{color:var(--ink);background:var(--sand)}
+.ic .rep{margin-top:8px;padding:8px 10px;border-radius:10px;background:var(--purple-soft)}
+.ic .send{display:inline-block;margin-top:8px;background:var(--purple);color:#fff;font-weight:600;font-size:11px;padding:5px 12px;border-radius:999px}
+.ic.quiet{opacity:0.6}
+.ic .more{color:var(--muted);font-size:12px;margin-left:6px}
+.hid{display:flex;align-items:center;gap:8px;margin:-4px 0 4px;font-size:12px;color:var(--muted)}
+.hid .eye{width:14px;height:14px;border-radius:50%;border:1.5px solid var(--muted);position:relative}
+.hid .eye::after{content:"";position:absolute;left:-3px;top:5px;width:18px;height:1.5px;background:var(--muted);transform:rotate(-35deg)}
+.ba-label{position:absolute;top:14px;font-size:11px;font-weight:700;letter-spacing:0.05em;text-transform:uppercase;padding:5px 10px;border-radius:999px;pointer-events:none}
+.ba-label.l{left:14px;background:#f1f1f1;color:#555}
+.ba-label.r{right:14px;background:var(--purple);color:#fff}
+.ba-line{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:var(--purple);pointer-events:none}
+.ba-handle{position:absolute;top:50%;left:var(--pos);width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;border:3px solid #fff;background:var(--purple);color:#fff;font-size:20px;font-weight:700;line-height:1;cursor:ew-resize;box-shadow:0 6px 18px -6px rgba(0,0,0,0.4);display:grid;place-items:center;padding:0}
+.ba-handle:focus-visible{outline:3px solid var(--purple-soft);outline-offset:3px}
+.ba-toggle{display:flex;justify-content:center;gap:8px;margin-top:18px}
+.ba-toggle button{border:1.5px solid var(--line);background:var(--paper);font:inherit;font-size:14px;font-weight:600;padding:8px 18px;border-radius:999px;cursor:pointer;color:var(--ink)}
+.ba-toggle button:hover{border-color:var(--purple);color:var(--purple)}
+@media(max-width:560px){.ba-wrap{padding:14px;border-radius:24px}.ba{height:540px}}
 </style>
 </head>
 <body>
@@ -322,26 +370,42 @@
       <p>When a video takes off, comments pile up faster than you can read them. Somewhere between the emojis and the "love this" replies is someone asking what your coaching costs, whether the course includes templates, or where to book a call. If you find that comment a week later, they've often already bought from someone who answered.</p>
     </div>
 
-      <div class="phone-stage" aria-hidden="true">
-        <div class="phone">
-          <div class="notch"></div>
-          <div class="bar">Inbox <span>3 buyers waiting</span></div>
-          <div class="c">
-            <div class="h"><b>M</b>@maya.builds<em>Wants to buy</em></div>
-            "Where do I sign up for the workshop you mentioned at the end?"
-            <div class="reply">Hey Maya, so glad you asked. Doors open Friday at 9am PT. I'll DM you the link the moment it's live.</div>
+      <div class="ba-wrap">
+      <div class="ba" style="--pos:50%">
+        <div class="ba-pane ba-before">
+          <div class="ba-top"><span>Comments</span><span class="muted">214</span></div>
+          <ul class="feed"><li><b style="background:#E8A0A0">L</b><div><span class="h">@lena.r</span><p>❤️❤️❤️❤️</p><span class="act">Reply · ♡</span></div></li><li><b style="background:#9DB4C9">G</b><div><span class="h">@gamerx99</span><p>first!!</p><span class="act">Reply · ♡</span></div></li><li><b style="background:#C9B38F">C</b><div><span class="h">@crypto_jay</span><p>I made $4,800 this week with one simple trick 👉 check my profile</p><span class="act">Reply · ♡</span></div></li><li><b style="background:#B9C99D">M</b><div><span class="h">@mikeyb</span><p>love this</p><span class="act">Reply · ♡</span></div></li><li><b style="background:#6B3FD9">M</b><div><span class="h">@maya.builds</span><p>Where do I sign up for the workshop you mentioned at the end?</p><span class="act">Reply · ♡</span></div></li><li><b style="background:#A9A9A9">T</b><div><span class="h">@throwaway_221</span><p>nobody asked. <span class="blur">this is the worst video on here</span></p><span class="act">Reply · ♡</span></div></li><li><b style="background:#D9B26E">S</b><div><span class="h">@sam.t</span><p>😂😂😂</p><span class="act">Reply · ♡</span></div></li><li><b style="background:#6B3FD9">J</b><div><span class="h">@jpark</span><p>Been watching for months. Does the Pro tier include the templates?</p><span class="act">Reply · ♡</span></div></li><li><b style="background:#E7A5C9">K</b><div><span class="h">@kacie.oh</span><p>love this 😍</p><span class="act">Reply · ♡</span></div></li><li><b style="background:#8FC9B9">A</b><div><span class="h">@alex.d</span><p>What mic do you use?</p><span class="act">Reply · ♡</span></div></li></ul>
+        </div>
+        <div class="ba-pane ba-after">
+          <div class="ba-top"><span>Inbox</span><span class="pill">2 buyers waiting</span></div>
+          <div class="hid"><span class="eye" aria-hidden="true"></span>Hidden: 1 spam, 1 bullying, 2 low-effort</div>
+          <p class="grp">Wants to buy</p>
+          <div class="ic hot">
+            <div class="ih"><b style="background:#6B3FD9">M</b>@maya.builds<em>Wants to buy</em></div>
+            <p>Where do I sign up for the workshop you mentioned at the end?</p>
+            <div class="rep">Hey Maya, so glad you asked. Doors open Friday at 9am PT. I'll DM you the link the moment it's live.</div>
             <span class="send">Send reply</span>
           </div>
-          <div class="c">
-            <div class="h"><b>J</b>@jpark<em>Question</em></div>
-            "Been watching for months. Does the Pro tier include the templates?"
+          <div class="ic">
+            <div class="ih"><b style="background:#6B3FD9">J</b>@jpark<em>Wants to buy</em></div>
+            <p>Been watching for months. Does the Pro tier include the templates?</p>
           </div>
-          <div class="c quiet">
-            <div class="h"><b>K</b>@kacie.oh</div>
-            "love this 😍"
-          </div>
+          <p class="grp">Questions</p>
+          <div class="ic"><div class="ih"><b style="background:#8FC9B9">A</b>@alex.d<em class="q">Question</em></div><p>What mic do you use?</p></div>
+          <p class="grp">Praise</p>
+          <div class="ic quiet"><div class="ih"><b style="background:#E7A5C9">K</b>@kacie.oh</div><p>love this 😍 <span class="more">+ 4 more</span></p></div>
+          
         </div>
+        <span class="ba-label l"><span class="lg">Your comments now</span><span class="sm">Before</span></span>
+        <span class="ba-label r"><span class="lg">In CommentConvert</span><span class="sm">After</span></span>
+        <div class="ba-line" aria-hidden="true"></div>
+        <button type="button" class="ba-handle" role="slider" aria-label="Drag to compare your comments now with the CommentConvert inbox" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span aria-hidden="true">&#8249; &#8250;</span></button>
       </div>
+      <div class="ba-toggle" role="group" aria-label="Show before or after">
+        <button type="button" data-pos="100">Before</button>
+        <button type="button" data-pos="0">After</button>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -705,6 +769,26 @@
       var n=tabs[(i+k+tabs.length)%tabs.length]; show(n); n.focus(); e.preventDefault();
     });
   });
+})();
+</script>
+<script>
+(function(){
+  var ba=document.querySelector('.ba'); if(!ba) return;
+  var handle=ba.querySelector('.ba-handle'), pos=50, drag=false;
+  function set(p){pos=Math.max(0,Math.min(100,p));ba.style.setProperty('--pos',pos+'%');handle.setAttribute('aria-valuenow',Math.round(pos));ba.classList.toggle('hide-l',pos<30);ba.classList.toggle('hide-r',pos>70);}
+  function fromEvent(e){var r=ba.getBoundingClientRect();set((e.clientX-r.left)/r.width*100);}
+  ba.addEventListener('pointerdown',function(e){drag=true;ba.setPointerCapture(e.pointerId);fromEvent(e);});
+  ba.addEventListener('pointermove',function(e){if(drag)fromEvent(e);});
+  ba.addEventListener('pointerup',function(){drag=false;});
+  ba.addEventListener('pointercancel',function(){drag=false;});
+  handle.addEventListener('keydown',function(e){var k={ArrowLeft:-5,ArrowRight:5,Home:-100,End:100}[e.key];if(k===undefined)return;set(pos+k);e.preventDefault();});
+  function glide(to,ms){var from=pos,t0=null;return new Promise(function(res){function step(t){if(!t0)t0=t;var k=Math.min(1,(t-t0)/ms);k=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;set(from+(to-from)*k);k<1?requestAnimationFrame(step):res();}requestAnimationFrame(step);});}
+  [].forEach.call(document.querySelectorAll('.ba-toggle button'),function(b){b.addEventListener('click',function(){glide(+b.dataset.pos,500);});});
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce&&'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();setTimeout(function(){if(drag)return;glide(85,700).then(function(){return glide(15,900);}).then(function(){return glide(50,600);});},400);}},{threshold:0.6});
+    io.observe(ba);
+  }
 })();
 </script>
 </body>
